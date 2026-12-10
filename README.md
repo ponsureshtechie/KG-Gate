@@ -1,4 +1,4 @@
-# KG-Gate: default-deny gating of treatment claims for medical RAG
+# KG-Gate: Default-deny Gating of Treatment Claims for Medical RAG
 
 Code and result files for the paper *"MedGuard-RAG: A Treatment-Claim Verification Framework for Mitigating Knowledge Poisoning in Medical RAG"* (Submitted to -----!!!------).
 
