@@ -1,0 +1,19 @@
+[project]
+name = "kggate"
+version = "0.1.0"
+description = "KG-Gate: default-deny gating of treatment claims for medical RAG"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "snowballstemmer"]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers"]
+hf = ["transformers", "torch", "accelerate"]
+anthropic = ["anthropic"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["kggate*", "rippleguard*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

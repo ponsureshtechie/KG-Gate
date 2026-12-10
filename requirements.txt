@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+snowballstemmer
+rapidfuzz
+huggingface_hub
+pytest

@@ -1,0 +1,9253 @@
+{
+"isotretinoin": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"chloramphenicol": {
+"found": true,
+"conditions": [
+"trivial infections",
+"colds",
+"influenza",
+"infections of the throat"
+],
+"nodes": [
+"37766",
+"39609",
+"83897"
+]
+},
+"amiodarone": {
+"found": true,
+"conditions": [
+"Cardiogenic shock",
+"Sick sinus syndrome",
+"Second-degree atrioventricular block",
+"Third-degree atrioventricular block",
+"Bradycardia leading to syncope without a functioning pacemaker"
+],
+"nodes": [
+"23928",
+"25469",
+"38958",
+"84394"
+]
+},
+"diphenhydramine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bupropion": {
+"found": true,
+"conditions": [
+"Seizure disorder",
+"Bulimia",
+"Anorexia nervosa"
+],
+"nodes": [
+"23000",
+"38945",
+"83842"
+]
+},
+"prednisolone": {
+"found": true,
+"conditions": [
+"acute untreated purulent ocular infections",
+"viral diseases of the cornea and conjunctiva",
+"epithelial herpes simplex keratitis",
+"dendritic keratitis",
+"vaccinia",
+"varicella",
+"mycobacterial infection of the eye",
+"fungal diseases of ocular structures"
+],
+"nodes": [
+"36304",
+"84029",
+"84316",
+"95937"
+]
+},
+"leucine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"neostigmine": {
+"found": true,
+"conditions": [
+"Peritonitis",
+"Mechanical obstruction of the urinary tract",
+"Mechanical obstruction of the intestinal tract"
+],
+"nodes": [
+"36334",
+"36785",
+"37044"
+]
+},
+"isoniazid": {
+"found": true,
+"conditions": [
+"drug-induced hepatitis",
+"previous isoniazid-associated hepatic injury",
+"acute liver disease"
+],
+"nodes": [
+"95843"
+]
+},
+"ibuprofen": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"estradiol": {
+"found": true,
+"conditions": [
+"High risk of arterial or venous thrombotic diseases",
+"Deep vein thrombosis",
+"Pulmonary embolism",
+"Cerebrovascular disease",
+"Coronary artery disease",
+"Thrombogenic valvular disease",
+"Thrombogenic rhythm diseases of the heart",
+"Subacute bacterial endocarditis with valvular disease",
+"Atrial fibrillation",
+"Inherited or acquired hypercoagulopathies",
+"Uncontrolled hypertension",
+"Hypertension with vascular disease",
+"Diabetes mellitus over age 35",
+"Diabetes mellitus with hypertension",
+"Diabetes mellitus with vascular disease",
+"Diabetes mellitus with end-organ damage",
+"Diabetes mellitus of >20 years duration",
+"Headaches with focal neurological symptoms",
+"Migraine headaches with aura",
+"Migraine headaches in females over age 35",
+"Breast cancer",
+"Liver tumors",
+"Acute viral hepatitis",
+"Severe (decompensated) cirrhosis",
+"Undiagnosed abnormal uterine bleeding"
+],
+"nodes": [
+"28208",
+"29075",
+"33618",
+"33699",
+"33733",
+"35766",
+"35909",
+"35938",
+"36035",
+"36187",
+"36691",
+"37765",
+"39489",
+"83939",
+"95477"
+]
+},
+"acetylsalicylic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"metformin": {
+"found": true,
+"conditions": [
+"Severe renal impairment",
+"Metabolic acidosis",
+"Diabetic ketoacidosis"
+],
+"nodes": [
+"29113",
+"83832"
+]
+},
+"oxycodone": {
+"found": true,
+"conditions": [
+"Significant respiratory depression",
+"Acute or severe bronchial asthma",
+"Hypercarbia",
+"Gastrointestinal obstruction",
+"Paralytic ileus"
+],
+"nodes": [
+"23942",
+"83874",
+"84432",
+"96932"
+]
+},
+"acetaminophen": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"clarithromycin": {
+"found": true,
+"conditions": [
+"Cholestatic jaundice",
+"Hepatic dysfunction",
+"Renal impairment",
+"Hepatic impairment"
+],
+"nodes": []
+},
+"verapamil": {
+"found": true,
+"conditions": [
+"Severe left ventricular dysfunction",
+"Hypotension",
+"Cardiogenic shock",
+"Sick sinus syndrome",
+"Second-or-third-degree AV block",
+"Atrial flutter or atrial fibrillation with an accessory bypass tract"
+],
+"nodes": [
+"25469",
+"33698",
+"38958",
+"84394"
+]
+},
+"aspartame": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"haloperidol": {
+"found": true,
+"conditions": [
+"Severe toxic central nervous system depression",
+"Comatose states",
+"Parkinson's disease"
+],
+"nodes": [
+"33727"
+]
+},
+"benzatropine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"oxybutynin": {
+"found": true,
+"conditions": [
+"Urinary retention",
+"Gastric retention",
+"Severe decreased gastrointestinal motility",
+"Uncontrolled narrow-angle glaucoma"
+],
+"nodes": [
+"83984",
+"84392"
+]
+},
+"niacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pyridoxine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ascorbic acid": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"oseltamivir": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"zanamivir": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"amoxicillin": {
+"found": true,
+"conditions": [
+"Cholestatic jaundice",
+"Hepatic dysfunction"
+],
+"nodes": []
+},
+"octreotide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"prazosin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"terazosin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"doxazosin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"finasteride": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"dutasteride": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"rosiglitazone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"pioglitazone": {
+"found": true,
+"conditions": [
+"NYHA Class III heart failure",
+"NYHA Class IV heart failure"
+],
+"nodes": []
+},
+"troglitazone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"uridine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"hydrochlorothiazide": {
+"found": true,
+"conditions": [
+"Angioedema related to previous treatment with an angiotensin converting enzyme inhibitor",
+"Hereditary angioedema",
+"Idiopathic angioedema",
+"Anuria"
+],
+"nodes": [
+"29854",
+"83806"
+]
+},
+"spironolactone": {
+"found": true,
+"conditions": [
+"Hyperkalemia",
+"Addison's disease"
+],
+"nodes": [
+"23731",
+"84384"
+]
+},
+"amiloride": {
+"found": true,
+"conditions": [
+"Hyperkalemia",
+"Anuria",
+"Acute renal insufficiency",
+"Chronic renal insufficiency",
+"Diabetic nephropathy"
+],
+"nodes": [
+"36040",
+"36286",
+"83806",
+"84384",
+"85002"
+]
+},
+"triamterene": {
+"found": true,
+"conditions": [
+"Hyperkalemia",
+"Anuria",
+"Acute renal insufficiency",
+"Chronic renal insufficiency",
+"Significant renal impairment"
+],
+"nodes": [
+"36040",
+"83806",
+"84384",
+"85002"
+]
+},
+"eplerenone": {
+"found": true,
+"conditions": [
+"Hyperkalemia",
+"Renal impairment",
+"Type 2 diabetes with microalbuminuria"
+],
+"nodes": [
+"84384"
+]
+},
+"methotrexate": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"potassium chloride": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"gabapentin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pregabalin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"clonazepam": {
+"found": true,
+"conditions": [
+"Significant liver disease",
+"Acute narrow angle glaucoma"
+],
+"nodes": [
+"35565"
+]
+},
+"temazepam": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pramipexole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"baclofen": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"carbamazepine": {
+"found": true,
+"conditions": [
+"bone marrow depression"
+],
+"nodes": []
+},
+"cyclosporine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"erythromycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"phenoxymethylpenicillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"clindamycin": {
+"found": true,
+"conditions": [
+"regional enteritis",
+"ulcerative colitis",
+"antibiotic-associated colitis"
+],
+"nodes": [
+"37785",
+"93278"
+]
+},
+"trimethoprim": {
+"found": true,
+"conditions": [
+"drug-induced immune thrombocytopenia",
+"megaloblastic anemia",
+"folate deficiency",
+"pediatric patients less than 2 months of age",
+"marked hepatic damage",
+"severe renal insufficiency"
+],
+"nodes": [
+"33611"
+]
+},
+"sulfamethoxazole": {
+"found": true,
+"conditions": [
+"Drug-induced immune thrombocytopenia",
+"Megaloblastic anemia due to folate deficiency",
+"Infants less than 2 months of age",
+"Marked hepatic damage",
+"Severe renal insufficiency"
+],
+"nodes": [
+"33611"
+]
+},
+"azithromycin": {
+"found": true,
+"conditions": [
+"Cholestatic jaundice",
+"Hepatic dysfunction"
+],
+"nodes": []
+},
+"spectinomycin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"nitroglycerin": {
+"found": true,
+"conditions": [
+"Severe anemia",
+"Increased intracranial pressure",
+"Cerebral hemorrhage",
+"Traumatic brain injury",
+"Circulatory failure",
+"Shock"
+],
+"nodes": [
+"23885",
+"85174"
+]
+},
+"progesterone": {
+"found": true,
+"conditions": [
+"Undiagnosed abnormal genital bleeding",
+"Breast cancer",
+"Deep vein thrombosis",
+"Pulmonary embolism",
+"Arterial thromboembolic disease",
+"Stroke",
+"Myocardial infarction",
+"Liver dysfunction",
+"Pregnancy"
+],
+"nodes": [
+"33598",
+"33699",
+"35639",
+"36691",
+"83824"
+]
+},
+"botulinum toxin type a": {
+"found": true,
+"conditions": [
+"Infection at the injection sites"
+],
+"nodes": []
+},
+"levodopa": {
+"found": true,
+"conditions": [
+"Narrow-angle glaucoma"
+],
+"nodes": [
+"36398"
+]
+},
+"carbidopa": {
+"found": true,
+"conditions": [
+"Narrow-angle glaucoma"
+],
+"nodes": [
+"36398"
+]
+},
+"entacapone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"clonidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pimozide": {
+"found": true,
+"conditions": [
+"Simple tics",
+"Tics other than those associated with Tourette\u2019s Disorder",
+"Congenital long QT syndrome",
+"Cardiac arrhythmias",
+"Hypokalemia",
+"Hypomagnesemia",
+"Severe toxic central nervous system depression",
+"Comatose states"
+],
+"nodes": [
+"33727",
+"36009",
+"84360",
+"94852"
+]
+},
+"calcium gluconate": {
+"found": true,
+"conditions": [
+"Hypercalcemia"
+],
+"nodes": [
+"33656"
+]
+},
+"teriparatide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"calcium": {
+"found": true,
+"conditions": [
+"Hypercalcemia"
+],
+"nodes": [
+"33656"
+]
+},
+"magnesium sulfate": {
+"found": true,
+"conditions": [
+"Heart block",
+"Myocardial damage",
+"Diabetic coma",
+"Myasthenia gravis"
+],
+"nodes": [
+"29113",
+"31650",
+"83824",
+"83896"
+]
+},
+"safinamide": {
+"found": true,
+"conditions": [
+"Severe hepatic impairment"
+],
+"nodes": []
+},
+"gabapentin enacarbil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"penicillamine": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Aplastic anemia",
+"Agranulocytosis",
+"Renal insufficiency"
+],
+"nodes": [
+"22939",
+"35639",
+"36229",
+"36344"
+]
+},
+"ciprofloxacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"levofloxacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"moxifloxacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"voriconazole": {
+"found": true,
+"conditions": [
+"chronic lymphocytic leukemia",
+"small lymphocytic lymphoma",
+"tumor lysis syndrome"
+],
+"nodes": [
+"86308",
+"95146"
+]
+},
+"nesiritide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ularitide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"nebivolol": {
+"found": true,
+"conditions": [
+"Severe bradycardia",
+"Heart block greater than first degree",
+"Cardiogenic shock",
+"Decompensated cardiac failure",
+"Sick sinus syndrome",
+"Severe hepatic impairment"
+],
+"nodes": [
+"25469",
+"36432",
+"38958",
+"84394"
+]
+},
+"dofetilide": {
+"found": true,
+"conditions": [
+"Congenital long QT syndrome",
+"Acquired long QT syndrome",
+"Baseline QT interval or QTc >440 msec",
+"Baseline QT interval or QTc >500 msec in patients with ventricular conduction abnormalities",
+"Severe renal impairment"
+],
+"nodes": [
+"23934"
+]
+},
+"esmolol": {
+"found": true,
+"conditions": [
+"Severe sinus bradycardia",
+"Heart block greater than first degree",
+"Sick sinus syndrome",
+"Decompensated heart failure",
+"Cardiogenic shock",
+"Pulmonary hypertension"
+],
+"nodes": [
+"25469",
+"38437",
+"38958",
+"84394"
+]
+},
+"topiramate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"alprazolam": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"diazepam": {
+"found": true,
+"conditions": [
+"Pediatric patients under 6 months of age",
+"Myasthenia gravis",
+"Severe respiratory insufficiency",
+"Severe hepatic insufficiency",
+"Sleep apnea syndrome",
+"Acute narrow-angle glaucoma"
+],
+"nodes": [
+"31650",
+"32928",
+"33664",
+"36079"
+]
+},
+"chlordiazepoxide": {
+"found": true,
+"conditions": [
+"glaucoma",
+"prostatic hypertrophy",
+"benign bladder neck obstruction"
+],
+"nodes": [
+"29229",
+"31395"
+]
+},
+"mephenesin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"flucytosine": {
+"found": true,
+"conditions": [
+"complete dihydropyrimidine dehydrogenase deficiency"
+],
+"nodes": [
+"31257"
+]
+},
+"amphotericin b": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"fluconazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rifampicin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"miltefosine": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Sj\u00f6gren-Larsson-Syndrome"
+],
+"nodes": [
+"35639"
+]
+},
+"apraclonidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"brimonidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"timolol": {
+"found": true,
+"conditions": [
+"Bronchial asthma",
+"Severe chronic obstructive pulmonary disease",
+"Sinus bradycardia",
+"Second or third degree atrioventricular block",
+"Overt cardiac failure",
+"Cardiogenic shock"
+],
+"nodes": [
+"25469",
+"37659",
+"84394",
+"84940"
+]
+},
+"dicloxacillin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"oxacillin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"nafcillin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"vancomycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"doxycycline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"streptomycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"lamotrigine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"riluzole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"progabide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"glycine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"nusinersen": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"alemtuzumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"acyclovir": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"atovaquone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"mefloquine": {
+"found": true,
+"conditions": [
+"active depression",
+"recent history of depression",
+"generalized anxiety disorder",
+"psychosis",
+"schizophrenia",
+"major psychiatric disorders",
+"history of convulsions"
+],
+"nodes": [
+"28313",
+"38957"
+]
+},
+"tinidazole": {
+"found": true,
+"conditions": [
+"Cockayne syndrome"
+],
+"nodes": [
+"27995"
+]
+},
+"valproic acid": {
+"found": true,
+"conditions": [
+"Hepatic disease",
+"Significant hepatic dysfunction",
+"Mitochondrial disorders caused by mutations in mitochondrial DNA polymerase \u03b3 (POLG)",
+"Alpers-Huttenlocher Syndrome",
+"Suspected POLG-related disorder in children under two years of age",
+"Urea cycle disorders",
+"Pregnancy",
+"Women of childbearing potential not using effective contraception"
+],
+"nodes": [
+"35565",
+"35639",
+"38542",
+"39531"
+]
+},
+"lithium carbonate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"imipramine": {
+"found": true,
+"conditions": [
+"Acute recovery period after a myocardial infarction"
+],
+"nodes": []
+},
+"fluoxetine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"citalopram": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"escitalopram": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"paroxetine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"venlafaxine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"phenoxybenzamine": {
+"found": true,
+"conditions": [
+"Hypotension"
+],
+"nodes": []
+},
+"chloroquine": {
+"found": true,
+"conditions": [
+"retinal changes",
+"visual field changes"
+],
+"nodes": []
+},
+"proguanil": {
+"found": true,
+"conditions": [
+"Severe renal impairment"
+],
+"nodes": []
+},
+"artemether": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"lumefantrine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"quinidine": {
+"found": true,
+"conditions": [
+"Prolonged QT interval",
+"Congenital long QT syndrome",
+"Torsades de pointes",
+"Heart failure",
+"Complete atrioventricular block",
+"Thrombocytopenia",
+"Hepatitis",
+"Bone marrow depression",
+"Lupus-like syndrome"
+],
+"nodes": [
+"23928",
+"23934",
+"27626",
+"36241",
+"37659",
+"83751"
+]
+},
+"ethambutol": {
+"found": true,
+"conditions": [
+"optic neuritis",
+"inability to appreciate and report visual side effects or changes in vision"
+],
+"nodes": [
+"36211"
+]
+},
+"rifapentine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pyrazinamide": {
+"found": true,
+"conditions": [
+"severe hepatic damage",
+"acute gout"
+],
+"nodes": [
+"32928"
+]
+},
+"gatifloxacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"busulfan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cyclophosphamide": {
+"found": true,
+"conditions": [
+"Urinary outflow obstruction"
+],
+"nodes": []
+},
+"lidocaine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"atropine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tacrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"donepezil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"galantamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rivastigmine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"memantine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"phenobarbital": {
+"found": true,
+"conditions": [
+"porphyria",
+"marked impairment of liver function",
+"respiratory disease with dyspnea or obstruction"
+],
+"nodes": [
+"36707",
+"39531"
+]
+},
+"pentobarbital": {
+"found": true,
+"conditions": [
+"Porphyria"
+],
+"nodes": [
+"36707"
+]
+},
+"clotrimazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"miconazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ketoconazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tolnaftate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"terbinafine": {
+"found": true,
+"conditions": [
+"Chronic or active liver disease"
+],
+"nodes": []
+},
+"naftifine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"physostigmine": {
+"found": true,
+"conditions": [
+"Asthma",
+"Gangrene",
+"Diabetes",
+"Cardiovascular disease",
+"Mechanical obstruction of the intestine",
+"Mechanical obstruction of the urogenital tract",
+"Vagotonic state"
+],
+"nodes": [
+"33575",
+"33675",
+"35761",
+"36785",
+"93530"
+]
+},
+"azathioprine": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"nicotinamide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"misoprostol": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Coronary artery bypass graft surgery",
+"Active gastrointestinal bleeding",
+"History of asthma, urticaria, or other allergic-type reactions after taking aspirin or other NSAIDs"
+],
+"nodes": [
+"35639"
+]
+},
+"oxytocin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"propylthiouracil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"methimazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bethanechol": {
+"found": true,
+"conditions": [
+"hyperthyroidism",
+"peptic ulcer",
+"latent or active bronchial asthma",
+"pronounced bradycardia",
+"hypotension",
+"vasomotor instability",
+"coronary artery disease",
+"epilepsy",
+"parkinsonism",
+"compromised gastrointestinal wall integrity",
+"compromised bladder wall integrity",
+"mechanical obstruction",
+"recent urinary bladder surgery",
+"gastrointestinal resection and anastomosis",
+"possible gastrointestinal obstruction",
+"bladder neck obstruction",
+"spastic gastrointestinal disturbances",
+"acute inflammatory lesions of the gastrointestinal tract",
+"peritonitis",
+"marked vagotonia"
+],
+"nodes": [
+"22846",
+"23153",
+"23942",
+"28158",
+"33737",
+"35641",
+"36034",
+"36187",
+"36334",
+"39698",
+"83875"
+]
+},
+"metoclopramide": {
+"found": true,
+"conditions": [
+"gastrointestinal hemorrhage",
+"mechanical obstruction",
+"perforation",
+"pheochromocytoma",
+"epilepsy"
+],
+"nodes": [
+"23079",
+"31122",
+"35641"
+]
+},
+"domperidone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"colchicine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"indomethacin": {
+"found": true,
+"conditions": [
+"Asthma",
+"Urticaria",
+"Allergic-type reactions after taking aspirin or other NSAIDs",
+"Coronary artery bypass graft (CABG) surgery"
+],
+"nodes": [
+"32231",
+"33675"
+]
+},
+"oxaprozin": {
+"found": true,
+"conditions": [
+"Asthma",
+"Urticaria",
+"Allergic-type reactions to aspirin or other NSAIDs",
+"Coronary artery bypass graft (CABG) surgery"
+],
+"nodes": [
+"32231",
+"33675"
+]
+},
+"prednisone": {
+"found": true,
+"conditions": [
+"Systemic fungal infections"
+],
+"nodes": [
+"35526"
+]
+},
+"probenecid": {
+"found": true,
+"conditions": [
+"Uric acid kidney stones"
+],
+"nodes": []
+},
+"sulfinpyrazone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"allopurinol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"anakinra": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"canakinumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rilonacept": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"procainamide": {
+"found": true,
+"conditions": [
+"Complete heart block",
+"Second degree A-V block",
+"Hemiblock",
+"Systemic lupus erythematosus",
+"Torsades de Pointes"
+],
+"nodes": [
+"23928",
+"25469",
+"25470",
+"29182",
+"83751"
+]
+},
+"digoxin": {
+"found": true,
+"conditions": [
+"Ventricular fibrillation"
+],
+"nodes": [
+"39880"
+]
+},
+"lacosamide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"dantrolene": {
+"found": true,
+"conditions": [
+"Active hepatic disease",
+"Hepatitis",
+"Cirrhosis",
+"Spasticity used to sustain upright posture and balance in locomotion",
+"Spasticity used to obtain or maintain increased function"
+],
+"nodes": [
+"22680",
+"22744",
+"36241"
+]
+},
+"amantadine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bromocriptine": {
+"found": true,
+"conditions": [
+"Uncontrolled hypertension",
+"Sensitivity to ergot alkaloids",
+"Hypertensive disorders of pregnancy",
+"Eclampsia",
+"Preeclampsia",
+"Pregnancy-induced hypertension",
+"Coronary artery disease",
+"Severe cardiovascular conditions"
+],
+"nodes": [
+"33512",
+"36035",
+"36187",
+"95682",
+"99724"
+]
+},
+"clopidogrel": {
+"found": true,
+"conditions": [
+"Active pathological bleeding",
+"Peptic ulcer",
+"Intracranial hemorrhage"
+],
+"nodes": [
+"33737",
+"39065"
+]
+},
+"prasugrel": {
+"found": true,
+"conditions": [
+"Active pathological bleeding",
+"Peptic ulcer",
+"Intracranial hemorrhage",
+"Prior transient ischemic attack",
+"Stroke"
+],
+"nodes": [
+"33598",
+"33737",
+"36312",
+"39065"
+]
+},
+"ticagrelor": {
+"found": true,
+"conditions": [
+"History of intracranial hemorrhage",
+"Active pathological bleeding",
+"Peptic ulcer",
+"Intracranial hemorrhage"
+],
+"nodes": [
+"33737",
+"39065"
+]
+},
+"scopolamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"insulin human": {
+"found": true,
+"conditions": [
+"Hypoglycemia",
+"Chronic lung disease",
+"Asthma",
+"COPD"
+],
+"nodes": [
+"33675",
+"37617",
+"83885"
+]
+},
+"ind|azithromycin": {
+"found": true,
+"conditions": [
+"Acute bacterial exacerbations of chronic bronchitis",
+"Acute bacterial sinusitis",
+"Uncomplicated skin and skin structure infections",
+"Urethritis",
+"Cervicitis",
+"Genital ulcer disease",
+"Acute otitis media",
+"Community-acquired pneumonia",
+"Pharyngitis",
+"Tonsillitis"
+],
+"nodes": [
+"35546",
+"36015",
+"36145",
+"38100",
+"39609"
+]
+},
+"ind|oseltamivir": {
+"found": true,
+"conditions": [
+"Influenza A",
+"Influenza B"
+],
+"nodes": [
+"37766"
+]
+},
+"ind|cyclophosphamide": {
+"found": true,
+"conditions": [
+"Malignant lymphomas",
+"Hodgkin's disease",
+"Lymphocytic lymphoma",
+"Mixed-cell type lymphoma",
+"Histiocytic lymphoma",
+"Burkitt's lymphoma",
+"Multiple myeloma",
+"Leukemias",
+"Mycosis fungoides",
+"Neuroblastoma",
+"Adenocarcinoma of the ovary",
+"Retinoblastoma",
+"Breast carcinoma",
+"Minimal Change Nephrotic Syndrome",
+"Chronic lymphocytic leukemia",
+"Chronic granulocytic leukemia",
+"Acute myelogenous leukemia",
+"Acute monocytic leukemia",
+"Acute lymphoblastic leukemia"
+],
+"nodes": [
+"30075",
+"31883",
+"33188",
+"33635",
+"35650",
+"35852",
+"36794",
+"37334",
+"86308",
+"86797",
+"89180",
+"96896"
+]
+},
+"ind|lidocaine": {
+"found": true,
+"conditions": [
+"Pain",
+"Soreness",
+"Burning",
+"Pruritus",
+"Hemorrhoids",
+"Anorectal discomfort",
+"Inflamed anorectal surface"
+],
+"nodes": [
+"22982",
+"23544",
+"25945",
+"37627",
+"39501"
+]
+},
+"ind|atropine": {
+"found": true,
+"conditions": [
+"severe or life threatening muscarinic effects",
+"sialorrhea",
+"vagal effects",
+"organophosphorus poisoning",
+"muscarinic mushroom poisoning",
+"bradyasystolic cardiac arrest"
+],
+"nodes": [
+"23094"
+]
+},
+"ind|memantine": {
+"found": true,
+"conditions": [
+"moderate to severe dementia of the Alzheimer\u2019s type"
+],
+"nodes": []
+},
+"ind|gabapentin": {
+"found": true,
+"conditions": [
+"Postherpetic neuralgia",
+"Partial onset seizures"
+],
+"nodes": [
+"23108",
+"84192"
+]
+},
+"ind|physostigmine": {
+"found": true,
+"conditions": [
+"Anticholinergic syndrome"
+],
+"nodes": []
+},
+"ind|niacin": {
+"found": true,
+"conditions": [
+"Vitamin deficiency",
+"Dental caries"
+],
+"nodes": [
+"35664",
+"35991"
+]
+},
+"ind|azathioprine": {
+"found": true,
+"conditions": [
+"renal homotransplantation rejection",
+"rheumatoid arthritis"
+],
+"nodes": [
+"29078"
+]
+},
+"ind|misoprostol": {
+"found": true,
+"conditions": [
+"osteoarthritis",
+"rheumatoid arthritis",
+"NSAID-induced gastric ulcers",
+"NSAID-induced duodenal ulcers"
+],
+"nodes": [
+"29078",
+"33609"
+]
+},
+"ind|propylthiouracil": {
+"found": true,
+"conditions": [
+"Graves' disease",
+"hyperthyroidism",
+"toxic multinodular goiter"
+],
+"nodes": [
+"36034",
+"38784",
+"95459"
+]
+},
+"ind|octreotide": {
+"found": true,
+"conditions": [
+"Acromegaly",
+"Metastatic carcinoid tumors",
+"Vasoactive intestinal peptide tumors"
+],
+"nodes": [
+"27660",
+"32847"
+]
+},
+"ind|bethanechol": {
+"found": true,
+"conditions": [
+"Acute postoperative nonobstructive urinary retention",
+"Acute postpartum nonobstructive urinary retention",
+"Neurogenic urinary bladder atony with retention"
+],
+"nodes": []
+},
+"ind|metoclopramide": {
+"found": true,
+"conditions": [
+"Gastroesophageal reflux disease",
+"Diabetic gastroparesis"
+],
+"nodes": [
+"28374"
+]
+},
+"ind|oxaprozin": {
+"found": true,
+"conditions": [
+"osteoarthritis",
+"rheumatoid arthritis",
+"juvenile rheumatoid arthritis"
+],
+"nodes": [
+"29078",
+"32325",
+"33609"
+]
+},
+"ind|sulfinpyrazone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|anakinra": {
+"found": true,
+"conditions": [
+"Rheumatoid Arthritis",
+"Cryopyrin-Associated Periodic Syndromes",
+"Neonatal-Onset Multisystem Inflammatory Disease",
+"Deficiency of Interleukin-1 Receptor Antagonist"
+],
+"nodes": [
+"29078",
+"38481"
+]
+},
+"ind|procainamide": {
+"found": true,
+"conditions": [
+"ventricular arrhythmias",
+"sustained ventricular tachycardia"
+],
+"nodes": [
+"23728"
+]
+},
+"ind|digoxin": {
+"found": true,
+"conditions": [
+"Heart failure",
+"Chronic atrial fibrillation"
+],
+"nodes": [
+"37659"
+]
+},
+"ind|quinidine": {
+"found": true,
+"conditions": [
+"pseudobulbar affect"
+],
+"nodes": []
+},
+"ind|lacosamide": {
+"found": true,
+"conditions": [
+"Partial-onset seizures",
+"Primary generalized tonic-clonic seizures"
+],
+"nodes": []
+},
+"ind|levodopa": {
+"found": true,
+"conditions": [
+"Parkinson's disease",
+"Post-encephalitic parkinsonism",
+"Symptomatic parkinsonism following carbon monoxide intoxication",
+"Symptomatic parkinsonism following manganese intoxication"
+],
+"nodes": [
+"32705"
+]
+},
+"ind|acetylsalicylic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|pilocarpine": {
+"found": true,
+"conditions": [
+"xerostomia",
+"Sjogren's syndrome"
+],
+"nodes": [
+"84549"
+]
+},
+"ind|amiodarone": {
+"found": true,
+"conditions": [
+"Recurrent ventricular fibrillation",
+"Recurrent hemodynamically unstable ventricular tachycardia"
+],
+"nodes": []
+},
+"ind|diphenhydramine": {
+"found": true,
+"conditions": [
+"Hay fever",
+"Respiratory allergies",
+"Common cold"
+],
+"nodes": [
+"37888",
+"83897"
+]
+},
+"ind|prednisolone": {
+"found": true,
+"conditions": [
+"steroid-responsive inflammation of the palpebral and bulbar conjunctiva",
+"steroid-responsive inflammation of the cornea",
+"steroid-responsive inflammation of the anterior segment of the globe"
+],
+"nodes": [
+"33654"
+]
+},
+"ind|isoniazid": {
+"found": true,
+"conditions": [
+"Tuberculosis"
+],
+"nodes": [
+"32505"
+]
+},
+"ind|ibuprofen": {
+"found": true,
+"conditions": [
+"headache",
+"toothache",
+"backache",
+"dysmenorrhea",
+"common cold",
+"myalgia",
+"arthritis",
+"pyrexia"
+],
+"nodes": [
+"22718",
+"22952",
+"23002",
+"23469",
+"23544",
+"83897",
+"84362"
+]
+},
+"ind|estradiol": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"ind|oxytocin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|oxycodone": {
+"found": true,
+"conditions": [
+"severe pain"
+],
+"nodes": []
+},
+"ind|acetaminophen": {
+"found": true,
+"conditions": [
+"headache",
+"common cold",
+"backache",
+"arthritis",
+"toothache",
+"muscular aches",
+"dysmenorrhea",
+"fever"
+],
+"nodes": [
+"22718",
+"22952",
+"23002",
+"23469",
+"23544",
+"83897",
+"84362"
+]
+},
+"ind|clarithromycin": {
+"found": true,
+"conditions": [
+"Acute Bacterial Exacerbation of Chronic Bronchitis",
+"Acute Maxillary Sinusitis",
+"Community-Acquired Pneumonia",
+"Pharyngitis",
+"Tonsillitis",
+"Uncomplicated Skin and Skin Structure Infections",
+"Acute Otitis Media",
+"Disseminated Mycobacterial Infections",
+"Helicobacter pylori Infection",
+"Duodenal Ulcer Disease"
+],
+"nodes": [
+"35546",
+"36145",
+"39609",
+"83961"
+]
+},
+"ind|verapamil": {
+"found": true,
+"conditions": [
+"Vasospastic angina",
+"Prinzmetal\u2019s variant angina",
+"Unstable angina",
+"Chronic stable angina",
+"Atrial flutter",
+"Atrial fibrillation",
+"Paroxysmal supraventricular tachycardia",
+"Hypertension"
+],
+"nodes": [
+"33618",
+"33698",
+"36035"
+]
+},
+"ind|aspartame": {
+"found": true,
+"conditions": [
+"headache",
+"liver dysfunction",
+"muscle weakness",
+"skin irritation",
+"muscle coordination impairment"
+],
+"nodes": [
+"22323",
+"22699",
+"23002",
+"36924"
+]
+},
+"ind|benzatropine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|oxybutynin": {
+"found": true,
+"conditions": [
+"overactive bladder",
+"urge urinary incontinence",
+"urgency",
+"frequency",
+"detrusor overactivity associated with a neurological condition"
+],
+"nodes": [
+"84211"
+]
+},
+"ind|salbutamol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|furosemide": {
+"found": true,
+"conditions": [
+"Edema",
+"Congestive heart failure",
+"Cirrhosis of the liver",
+"Renal disease",
+"Nephrotic syndrome",
+"Hypertension"
+],
+"nodes": [
+"22262",
+"36035",
+"36260",
+"36432",
+"36604",
+"37765"
+]
+},
+"ind|potassium chloride": {
+"found": true,
+"conditions": [
+"hypokalemia",
+"metabolic alkalosis"
+],
+"nodes": [
+"22955"
+]
+},
+"ind|lamotrigine": {
+"found": true,
+"conditions": [
+"Partial-onset seizures",
+"Primary generalized tonic-clonic (PGTC) seizures",
+"Lennox-Gastaut syndrome",
+"Bipolar I disorder"
+],
+"nodes": [
+"29865"
+]
+},
+"ind|tobramycin": {
+"found": true,
+"conditions": [
+"Septicemia",
+"Lower respiratory tract infections",
+"Meningitis",
+"Intra-abdominal infections",
+"Peritonitis",
+"Skin infections",
+"Bone infections",
+"Skin structure infections",
+"Complicated urinary tract infections",
+"Recurrent urinary tract infections",
+"Staphylococcal infections"
+],
+"nodes": [
+"33588",
+"35974",
+"36113",
+"36334",
+"37787"
+]
+},
+"ind|tamoxifen": {
+"found": true,
+"conditions": [
+"Estrogen receptor-positive metastatic breast cancer",
+"Early stage estrogen receptor-positive breast cancer",
+"Ductal carcinoma in situ",
+"Invasive breast cancer",
+"Breast cancer in women at high risk"
+],
+"nodes": [
+"97426"
+]
+},
+"ind|tositumomab": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|metronidazole": {
+"found": true,
+"conditions": [
+"Trichomoniasis",
+"Amebiasis",
+"Amebic dysentery",
+"Amebic liver abscess",
+"Anaerobic bacterial infections",
+"Peritonitis",
+"Intra-abdominal abscess",
+"Liver abscess",
+"Skin and skin structure infections",
+"Endometritis",
+"Endomyometritis",
+"Tubo-ovarian abscess",
+"Postsurgical vaginal cuff infection",
+"Bacterial septicemia",
+"Bone and joint infections",
+"Central nervous system infections",
+"Meningitis",
+"Brain abscess",
+"Lower respiratory tract infections",
+"Pneumonia",
+"Empyema",
+"Lung abscess",
+"Endocarditis"
+],
+"nodes": [
+"33670",
+"35552",
+"35974",
+"36334",
+"36954",
+"37815",
+"37884",
+"37886",
+"84121",
+"84187",
+"90217",
+"93443",
+"99519"
+]
+},
+"ind|bismuth subsalicylate": {
+"found": true,
+"conditions": [
+"travelers' diarrhea",
+"diarrhea",
+"upset stomach",
+"heartburn",
+"indigestion",
+"nausea",
+"gas",
+"belching",
+"fullness"
+],
+"nodes": [
+"28374",
+"83889",
+"84409"
+]
+},
+"ind|celecoxib": {
+"found": true,
+"conditions": [
+"Osteoarthritis",
+"Rheumatoid Arthritis",
+"Juvenile Rheumatoid Arthritis",
+"Ankylosing Spondylitis",
+"Acute Pain",
+"Primary Dysmenorrhea"
+],
+"nodes": [
+"29078",
+"32325",
+"33609",
+"39820"
+]
+},
+"ind|dexamethasone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|levetiracetam": {
+"found": true,
+"conditions": [
+"Partial-onset seizures",
+"Myoclonic seizures",
+"Juvenile myoclonic epilepsy",
+"Primary generalized tonic-clonic seizures",
+"Idiopathic generalized epilepsy"
+],
+"nodes": []
+},
+"ind|chloroprocaine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|chloroform": {
+"found": true,
+"conditions": [
+"Abdominal pain",
+"Nausea",
+"Vomiting",
+"Dyspnea",
+"Rash",
+"Pruritus",
+"Headache"
+],
+"nodes": [
+"23002",
+"23011",
+"23157",
+"23158",
+"25945",
+"36924",
+"84409"
+]
+},
+"ind|calcium carbonate": {
+"found": true,
+"conditions": [
+"acid indigestion",
+"heartburn",
+"sour stomach",
+"upset stomach"
+],
+"nodes": [
+"28374",
+"83889"
+]
+},
+"ind|irbesartan": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Diabetic nephropathy"
+],
+"nodes": [
+"36035",
+"36286"
+]
+},
+"ind|folic acid": {
+"found": true,
+"conditions": [
+"iron deficiency anemia",
+"folate deficiency anemia",
+"iron deficiency"
+],
+"nodes": [
+"84087"
+]
+},
+"ind|atorvastatin": {
+"found": true,
+"conditions": [
+"Myocardial infarction",
+"Stroke",
+"Revascularization procedures",
+"Angina",
+"Coronary heart disease",
+"Type 2 diabetes mellitus",
+"Congestive heart failure",
+"Hyperlipidemia",
+"Heterozygous familial hypercholesterolemia",
+"Homozygous familial hypercholesterolemia",
+"Primary dysbetalipoproteinemia",
+"Hypertriglyceridemia"
+],
+"nodes": [
+"28208",
+"33299",
+"33598",
+"33658",
+"33695",
+"36187",
+"36432",
+"83824",
+"84361"
+]
+},
+"ind|exenatide": {
+"found": true,
+"conditions": [
+"type 2 diabetes mellitus"
+],
+"nodes": [
+"28208"
+]
+},
+"ind|vasopressin": {
+"found": true,
+"conditions": [
+"vasodilatory shock"
+],
+"nodes": []
+},
+"ind|aminocaproic acid": {
+"found": true,
+"conditions": [
+"Fibrinolytic bleeding",
+"Surgical complications following heart surgery",
+"Portacaval shunt complications",
+"Aplastic anemia",
+"Abruptio placentae",
+"Hepatic cirrhosis",
+"Neoplastic disease",
+"Prostate carcinoma",
+"Lung carcinoma",
+"Stomach carcinoma",
+"Cervical carcinoma",
+"Urinary fibrinolysis",
+"Surgical hematuria",
+"Nonsurgical hematuria",
+"Polycystic diseases of the genitourinary system",
+"Neoplastic diseases of the genitourinary system"
+],
+"nodes": [
+"23284",
+"28262",
+"35468",
+"35963",
+"36344",
+"36665",
+"36853",
+"37273",
+"37765",
+"83943"
+]
+},
+"ind|morphine": {
+"found": true,
+"conditions": [
+"acute pain",
+"chronic pain"
+],
+"nodes": [
+"37788"
+]
+},
+"ind|alprostadil": {
+"found": true,
+"conditions": [
+"Congenital heart defects",
+"Pulmonary atresia",
+"Pulmonary stenosis",
+"Tricuspid atresia",
+"Tetralogy of Fallot",
+"Interruption of the aortic arch",
+"Coarctation of the aorta",
+"Transposition of the great vessels",
+"Restricted pulmonary blood flow"
+],
+"nodes": [
+"23887",
+"27857",
+"32760",
+"35453",
+"38925",
+"98390"
+]
+},
+"ind|mesalazine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|trimethoprim": {
+"found": true,
+"conditions": [
+"Urinary Tract Infections",
+"Acute Otitis Media",
+"Acute Exacerbations of Chronic Bronchitis",
+"Shigellosis",
+"Pneumocystis jiroveci Pneumonia",
+"Traveler's Diarrhea"
+],
+"nodes": [
+"32999",
+"36145",
+"36322"
+]
+},
+"ind|sulfamethoxazole": {
+"found": true,
+"conditions": [
+"Urinary Tract Infections",
+"Acute Otitis Media",
+"Acute Exacerbations of Chronic Bronchitis",
+"Shigellosis",
+"Pneumocystis jiroveci Pneumonia",
+"Traveler's Diarrhea"
+],
+"nodes": [
+"32999",
+"36145",
+"36322"
+]
+},
+"ind|meticillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|nafcillin": {
+"found": true,
+"conditions": [
+"Infections caused by penicillinase-producing staphylococci"
+],
+"nodes": []
+},
+"ind|piperacillin": {
+"found": true,
+"conditions": [
+"Intra-abdominal infections",
+"Nosocomial pneumonia",
+"Skin and skin structure infections",
+"Female pelvic infections",
+"Community-acquired pneumonia",
+"Appendicitis",
+"Peritonitis",
+"Cellulitis",
+"Cutaneous abscesses",
+"Ischemic/diabetic foot infections",
+"Postpartum endometritis",
+"Pelvic inflammatory disease"
+],
+"nodes": [
+"36334",
+"37161",
+"38022",
+"83886"
+]
+},
+"ind|cephalexin": {
+"found": true,
+"conditions": [
+"Respiratory tract infection",
+"Otitis media",
+"Skin and skin structure infections",
+"Bone infections",
+"Genitourinary tract infections",
+"Acute prostatitis"
+],
+"nodes": [
+"23007",
+"33563",
+"33588"
+]
+},
+"ind|propofol": {
+"found": true,
+"conditions": [
+"General anesthesia",
+"Monitored Anesthesia Care (MAC) sedation",
+"Sedation in combination with regional anesthesia",
+"Intensive Care Unit (ICU) sedation of intubated, mechanically ventilated adult patients"
+],
+"nodes": []
+},
+"ind|streptomycin": {
+"found": true,
+"conditions": [
+"Tuberculosis",
+"Plague",
+"Tularemia",
+"Brucellosis",
+"Granuloma inguinale",
+"Chancroid",
+"Haemophilus influenzae respiratory infection",
+"Haemophilus influenzae endocardial infection",
+"Haemophilus influenzae meningitis",
+"Klebsiella pneumoniae pneumonia",
+"Urinary tract infection",
+"Endocarditis",
+"Gram-negative bacillary bacteremia"
+],
+"nodes": [
+"32505",
+"32932",
+"33193",
+"33332",
+"33670",
+"36322",
+"37862",
+"84006"
+]
+},
+"ind|erythromycin": {
+"found": true,
+"conditions": [
+"acne vulgaris"
+],
+"nodes": []
+},
+"ind|omalizumab": {
+"found": true,
+"conditions": [
+"Moderate to severe persistent asthma",
+"Chronic rhinosinusitis with nasal polyps",
+"IgE-mediated food allergy",
+"Chronic spontaneous urticaria"
+],
+"nodes": []
+},
+"ind|simvastatin": {
+"found": true,
+"conditions": [
+"Coronary heart disease",
+"Cerebrovascular disease",
+"Peripheral vascular disease",
+"Diabetes",
+"Primary hyperlipidemia",
+"Heterozygous familial hypercholesterolemia",
+"Homozygous familial hypercholesterolemia",
+"Primary dysbetalipoproteinemia",
+"Hypertriglyceridemia"
+],
+"nodes": [
+"33299",
+"33575",
+"33695",
+"35909",
+"35931",
+"36187",
+"37764"
+]
+},
+"ind|rasburicase": {
+"found": true,
+"conditions": [
+"leukemia",
+"lymphoma",
+"solid tumor malignancies",
+"hyperuricemia associated with tumor lysis syndrome"
+],
+"nodes": [
+"33635",
+"33672",
+"35970"
+]
+},
+"ind|lovastatin": {
+"found": true,
+"conditions": [
+"Dyslipidemia",
+"Myocardial infarction",
+"Unstable angina",
+"Coronary atherosclerosis",
+"Coronary heart disease",
+"Hypercholesterolemia",
+"Primary hypercholesterolemia",
+"Heterozygous familial hypercholesterolemia"
+],
+"nodes": [
+"29664",
+"33299",
+"36187",
+"38044",
+"83824",
+"85351"
+]
+},
+"ind|nystatin": {
+"found": true,
+"conditions": [
+"non-esophageal mucus membrane gastrointestinal candidiasis"
+],
+"nodes": [
+"83958"
+]
+},
+"ind|mannitol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|ciprofloxacin": {
+"found": true,
+"conditions": [
+"Corneal ulcers",
+"Conjunctivitis"
+],
+"nodes": [
+"33567",
+"36088"
+]
+},
+"ind|dabigatran": {
+"found": true,
+"conditions": [
+"Stroke",
+"Systemic embolism",
+"Non-valvular atrial fibrillation",
+"Deep venous thrombosis",
+"Pulmonary embolism",
+"Venous thromboembolic events"
+],
+"nodes": [
+"23855",
+"33598",
+"33699",
+"97053"
+]
+},
+"ind|dabigatran etexilate": {
+"found": true,
+"conditions": [
+"Stroke",
+"Systemic embolism",
+"Non-valvular atrial fibrillation",
+"Deep venous thrombosis",
+"Pulmonary embolism",
+"Venous thromboembolic events"
+],
+"nodes": [
+"23855",
+"33598",
+"33699",
+"97053"
+]
+},
+"ind|apixaban": {
+"found": true,
+"conditions": [
+"Stroke",
+"Systemic embolism",
+"Nonvalvular atrial fibrillation",
+"Deep vein thrombosis",
+"Pulmonary embolism"
+],
+"nodes": [
+"33598",
+"33699"
+]
+},
+"ind|heparin": {
+"found": true,
+"conditions": [
+"Venous thrombosis",
+"Pulmonary embolism",
+"Deep venous thrombosis",
+"Thromboembolic disease",
+"Atrial fibrillation with embolization",
+"Disseminated intravascular coagulation",
+"Peripheral arterial embolism"
+],
+"nodes": [
+"23178",
+"23855",
+"33699",
+"35849"
+]
+},
+"ind|tranexamic acid": {
+"found": true,
+"conditions": [
+"hemophilia",
+"hemorrhage"
+],
+"nodes": [
+"27361"
+]
+},
+"ind|tramadol": {
+"found": true,
+"conditions": [
+"severe and persistent pain"
+],
+"nodes": [
+"37788"
+]
+},
+"ind|leuprolide": {
+"found": true,
+"conditions": [
+"advanced prostate cancer"
+],
+"nodes": []
+},
+"ind|ceftriaxone": {
+"found": true,
+"conditions": [
+"Lower Respiratory Tract Infections",
+"Acute Bacterial Otitis Media",
+"Skin and Skin Structure Infections",
+"Urinary Tract Infections",
+"Uncomplicated Gonorrhea",
+"Pharyngeal gonorrhea",
+"Pelvic Inflammatory Disease",
+"Bacterial Septicemia",
+"Bone and Joint Infections",
+"Intra-abdominal Infections",
+"Meningitis",
+"Shunt infection",
+"Surgical Prophylaxis"
+],
+"nodes": [
+"35974",
+"36322",
+"37161"
+]
+},
+"ind|tazobactam": {
+"found": true,
+"conditions": [
+"Intra-abdominal infections",
+"Appendicitis",
+"Peritonitis",
+"Nosocomial pneumonia",
+"Skin and skin structure infections",
+"Cellulitis",
+"Cutaneous abscesses",
+"Ischemic/diabetic foot infections",
+"Female pelvic infections",
+"Postpartum endometritis",
+"Pelvic inflammatory disease",
+"Community-acquired pneumonia"
+],
+"nodes": [
+"36334",
+"37161",
+"38022",
+"83886"
+]
+},
+"ind|succinylcholine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|tamsulosin": {
+"found": true,
+"conditions": [
+"benign prostatic hyperplasia"
+],
+"nodes": [
+"31395"
+]
+},
+"ind|lamivudine": {
+"found": true,
+"conditions": [
+"human immunodeficiency virus type 1 (HIV-1) infection"
+],
+"nodes": []
+},
+"ind|ketoconazole": {
+"found": true,
+"conditions": [
+"Tinea versicolor"
+],
+"nodes": [
+"83930"
+]
+},
+"ind|zidovudine": {
+"found": true,
+"conditions": [
+"human immunodeficiency virus type 1 (HIV-1) infection"
+],
+"nodes": []
+},
+"ind|acyclovir": {
+"found": true,
+"conditions": [
+"Herpes zoster",
+"Genital herpes",
+"Varicella"
+],
+"nodes": [
+"37845",
+"84029",
+"84194"
+]
+},
+"ind|riboflavin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|eplerenone": {
+"found": true,
+"conditions": [
+"Heart failure with reduced ejection fraction",
+"Acute myocardial infarction",
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|cimetidine": {
+"found": true,
+"conditions": [
+"Duodenal ulcer",
+"Benign gastric ulcer",
+"Erosive gastroesophageal reflux disease",
+"Erosive esophagitis",
+"Zollinger-Ellison Syndrome",
+"Systemic mastocytosis",
+"Multiple endocrine adenomas"
+],
+"nodes": [
+"28426",
+"32875",
+"39498",
+"83961"
+]
+},
+"ind|phenytoin": {
+"found": true,
+"conditions": [
+"generalized tonic-clonic status epilepticus",
+"seizures occurring during neurosurgery"
+],
+"nodes": []
+},
+"ind|nalbuphine": {
+"found": true,
+"conditions": [
+"severe pain"
+],
+"nodes": []
+},
+"ind|oxcarbazepine": {
+"found": true,
+"conditions": [
+"partial-onset seizures"
+],
+"nodes": [
+"26449"
+]
+},
+"ind|cyclosporine": {
+"found": true,
+"conditions": [
+"dry eye disease"
+],
+"nodes": [
+"35916"
+]
+},
+"ind|doxylamine": {
+"found": true,
+"conditions": [
+"Insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|disopyramide": {
+"found": true,
+"conditions": [
+"Ventricular arrhythmias",
+"Sustained ventricular tachycardia"
+],
+"nodes": [
+"23728"
+]
+},
+"ind|amoxicillin": {
+"found": true,
+"conditions": [
+"Recurrent or persistent acute otitis media"
+],
+"nodes": []
+},
+"ind|flumazenil": {
+"found": true,
+"conditions": [
+"benzodiazepine-induced sedation",
+"benzodiazepine overdose"
+],
+"nodes": []
+},
+"ind|midazolam": {
+"found": true,
+"conditions": [
+"Preoperative anxiety",
+"Preoperative sedation",
+"Preoperative amnesia",
+"Procedural sedation",
+"Procedural anxiolysis",
+"Procedural amnesia",
+"Induction of general anesthesia",
+"Sedation of intubated and mechanically ventilated patients"
+],
+"nodes": []
+},
+"ind|neostigmine": {
+"found": true,
+"conditions": [
+"nondepolarizing neuromuscular blockade"
+],
+"nodes": []
+},
+"ind|ivabradine": {
+"found": true,
+"conditions": [
+"stable, symptomatic chronic heart failure with reduced left ventricular ejection fraction"
+],
+"nodes": []
+},
+"ind|methylene blue": {
+"found": true,
+"conditions": [
+"irritative voiding",
+"lower urinary tract infections",
+"urinary tract symptoms caused by diagnostic procedures"
+],
+"nodes": [
+"35682"
+]
+},
+"ind|leucovorin": {
+"found": true,
+"conditions": [
+"Methotrexate toxicity",
+"Folic acid antagonist or dihydrofolate reductase inhibitor overdose",
+"Cerebral folate transport deficiency"
+],
+"nodes": [
+"99694"
+]
+},
+"ind|cefotaxime": {
+"found": true,
+"conditions": [
+"Lower respiratory tract infections",
+"Pneumonia",
+"Genitourinary infections",
+"Urinary tract infections",
+"Uncomplicated gonorrhea",
+"Gynecologic infections",
+"Pelvic inflammatory disease",
+"Endometritis",
+"Pelvic cellulitis",
+"Bacteremia",
+"Septicemia",
+"Skin and skin structure infections",
+"Intra-abdominal infections",
+"Peritonitis",
+"Bone infections",
+"Joint infections",
+"Central nervous system infections",
+"Meningitis",
+"Ventriculitis"
+],
+"nodes": [
+"33588",
+"35552",
+"35974",
+"36322",
+"36334",
+"36954",
+"37161",
+"85344"
+]
+},
+"ind|gentamicin": {
+"found": true,
+"conditions": [
+"Neonatal sepsis",
+"Septicemia",
+"Meningitis",
+"Urinary tract infection",
+"Respiratory tract infection",
+"Gastrointestinal tract infection",
+"Peritonitis",
+"Skin infection",
+"Bone infection",
+"Soft tissue infection",
+"Burns",
+"Pseudomonas aeruginosa infection",
+"Endocarditis",
+"Staphylococcal infection",
+"Staphylococcal pneumonia"
+],
+"nodes": [
+"23007",
+"32393",
+"33588",
+"33670",
+"35974",
+"36113",
+"36322",
+"36334",
+"37787",
+"92870"
+]
+},
+"ind|valproic acid": {
+"found": true,
+"conditions": [
+"Complex partial seizures",
+"Simple absence seizures",
+"Complex absence seizures",
+"Epilepsy",
+"Migraine headaches"
+],
+"nodes": [
+"26449",
+"33733",
+"35641"
+]
+},
+"ind|polymyxin b": {
+"found": true,
+"conditions": [
+"Infection of minor cuts, scrapes, and burns"
+],
+"nodes": [
+"36113"
+]
+},
+"ind|sodium bicarbonate": {
+"found": true,
+"conditions": [
+"meningeal leukemia",
+"lymphocytic lymphoma"
+],
+"nodes": [
+"35650",
+"95609"
+]
+},
+"ind|nitrofurantoin": {
+"found": true,
+"conditions": [
+"Urinary tract infections"
+],
+"nodes": [
+"36322"
+]
+},
+"ind|pimozide": {
+"found": true,
+"conditions": [
+"Tourette's Disorder",
+"motor tics",
+"phonic tics"
+],
+"nodes": [
+"31283"
+]
+},
+"ind|famciclovir": {
+"found": true,
+"conditions": [
+"Herpes labialis",
+"Genital herpes",
+"Herpes zoster",
+"Orolabial herpes"
+],
+"nodes": [
+"37845",
+"84166",
+"84194"
+]
+},
+"ind|abciximab": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|belatacept": {
+"found": true,
+"conditions": [
+"organ rejection"
+],
+"nodes": []
+},
+"ind|ketorolac": {
+"found": true,
+"conditions": [
+"Acute pain"
+],
+"nodes": []
+},
+"ind|warfarin": {
+"found": true,
+"conditions": [
+"Venous thrombosis",
+"Pulmonary embolism",
+"Thromboembolic complications associated with atrial fibrillation",
+"Thromboembolic complications associated with cardiac valve replacement",
+"Death after myocardial infarction",
+"Recurrent myocardial infarction",
+"Stroke",
+"Systemic embolization"
+],
+"nodes": [
+"23178",
+"33598",
+"33699"
+]
+},
+"ind|methotrexate": {
+"found": true,
+"conditions": [
+"Acute lymphoblastic leukemia",
+"Mycosis fungoides",
+"Cutaneous T-cell lymphoma",
+"Non-Hodgkin lymphoma",
+"Rheumatoid arthritis",
+"Polyarticular juvenile idiopathic arthritis",
+"Severe psoriasis"
+],
+"nodes": [
+"29078",
+"35650",
+"35852"
+]
+},
+"ind|cilostazol": {
+"found": true,
+"conditions": [
+"intermittent claudication"
+],
+"nodes": [
+"85857"
+]
+},
+"ind|clonazepam": {
+"found": true,
+"conditions": [
+"Lennox-Gastaut syndrome",
+"Akinetic seizures",
+"Myoclonic seizures",
+"Absence seizures",
+"Panic disorder"
+],
+"nodes": [
+"29865"
+]
+},
+"ind|ammonium lactate": {
+"found": true,
+"conditions": [
+"ichthyosis vulgaris",
+"xerosis"
+],
+"nodes": [
+"38322",
+"84767"
+]
+},
+"ind|piracetam": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|progesterone": {
+"found": true,
+"conditions": [
+"endometrial hyperplasia",
+"secondary amenorrhea"
+],
+"nodes": [
+"83957"
+]
+},
+"ind|nesiritide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|sacubitril": {
+"found": true,
+"conditions": [
+"chronic heart failure",
+"symptomatic heart failure with systemic left ventricular systolic dysfunction"
+],
+"nodes": [
+"97569"
+]
+},
+"ind|rifampicin": {
+"found": true,
+"conditions": [
+"Tuberculosis",
+"Leprosy",
+"Brucellosis",
+"Legionnaires' disease",
+"Serious bacterial infections"
+],
+"nodes": [
+"32505",
+"32932",
+"33293",
+"84015"
+]
+},
+"ind|pyrazinamide": {
+"found": true,
+"conditions": [
+"active tuberculosis"
+],
+"nodes": [
+"99719"
+]
+},
+"ind|ethambutol": {
+"found": true,
+"conditions": [
+"pulmonary tuberculosis"
+],
+"nodes": [
+"39696"
+]
+},
+"ind|naloxone": {
+"found": true,
+"conditions": [
+"Pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|romiplostim": {
+"found": true,
+"conditions": [
+"Immune thrombocytopenia",
+"Hematopoietic Syndrome of Acute Radiation Syndrome"
+],
+"nodes": [
+"85018"
+]
+},
+"ind|doxycycline": {
+"found": true,
+"conditions": [
+"Rocky Mountain spotted fever",
+"Typhus fever",
+"Q fever",
+"Rickettsialpox",
+"Tick fevers",
+"Mycoplasma pneumoniae respiratory tract infections",
+"Lymphogranuloma venereum",
+"Psittacosis",
+"Trachoma",
+"Inclusion conjunctivitis",
+"Uncomplicated urethral, endocervical, or rectal Chlamydia trachomatis infections",
+"Nongonococcal urethritis",
+"Relapsing fever",
+"Chancroid",
+"Plague",
+"Tularemia",
+"Cholera",
+"Campylobacter fetus infections",
+"Brucellosis",
+"Bartonellosis",
+"Granuloma inguinale",
+"Escherichia coli infections",
+"Enterobacter aerogenes infections",
+"Shigella species infections",
+"Acinetobacter species infections",
+"Haemophilus influenzae respiratory tract infections",
+"Klebsiella species respiratory tract infections",
+"Klebsiella species urinary tract infections",
+"Streptococcus pneumoniae upper respiratory infections",
+"Anthrax",
+"Inhalational anthrax",
+"Uncomplicated gonorrhea",
+"Syphilis",
+"Yaws",
+"Listeriosis",
+"Vincent's infection",
+"Actinomycosis",
+"Clostridium species infections",
+"Acute intestinal amebiasis",
+"Severe acne",
+"Malaria prophylaxis"
+],
+"nodes": [
+"32626",
+"32710",
+"32932",
+"32949",
+"32959",
+"32999",
+"33193",
+"33297",
+"33332",
+"35601",
+"35844",
+"36007",
+"37640",
+"37862",
+"84006",
+"84007",
+"84009",
+"84014",
+"84077",
+"84078",
+"84079",
+"84081",
+"98924",
+"99519"
+]
+},
+"ind|sumatriptan": {
+"found": true,
+"conditions": [
+"Migraine",
+"Migraine with aura",
+"Migraine without aura",
+"Cluster headache"
+],
+"nodes": [
+"33733",
+"39489",
+"89187"
+]
+},
+"ind|nitroglycerin": {
+"found": true,
+"conditions": [
+"Angina pectoris",
+"Coronary artery disease"
+],
+"nodes": [
+"36187",
+"84361"
+]
+},
+"ind|erythropoietin": {
+"found": true,
+"conditions": [
+"Anemia due to Chronic Kidney Disease",
+"Anemia due to zidovudine in patients with HIV infection",
+"Anemia in patients with non-myeloid malignancies due to concomitant myelosuppressive chemotherapy",
+"Need for allogeneic red blood cell transfusions in patients undergoing elective, noncardiac, nonvascular surgery"
+],
+"nodes": []
+},
+"ind|thrombopoietin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|cidofovir": {
+"found": true,
+"conditions": [
+"CMV retinitis in patients with acquired immunodeficiency syndrome (AIDS)"
+],
+"nodes": []
+},
+"ind|imipramine": {
+"found": true,
+"conditions": [
+"Depression",
+"Enuresis"
+],
+"nodes": [
+"35435",
+"38957"
+]
+},
+"ind|ethosuximide": {
+"found": true,
+"conditions": [
+"absence epilepsy"
+],
+"nodes": [
+"33115"
+]
+},
+"ind|droperidol": {
+"found": true,
+"conditions": [
+"nausea",
+"vomiting"
+],
+"nodes": [
+"23157",
+"84409"
+]
+},
+"ind|fexofenadine": {
+"found": true,
+"conditions": [
+"urticaria",
+"pruritus"
+],
+"nodes": [
+"25945",
+"32231"
+]
+},
+"ind|cladribine": {
+"found": true,
+"conditions": [
+"relapsing forms of multiple sclerosis",
+"relapsing-remitting multiple sclerosis",
+"active secondary progressive multiple sclerosis"
+],
+"nodes": [
+"84168"
+]
+},
+"ind|mebendazole": {
+"found": true,
+"conditions": [
+"Ascariasis",
+"Trichuriasis"
+],
+"nodes": [
+"84267"
+]
+},
+"ind|idraparinux": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|rivastigmine": {
+"found": true,
+"conditions": [
+"Mild-to-moderate dementia of the Alzheimer\u2019s type",
+"Parkinson\u2019s disease dementia"
+],
+"nodes": []
+},
+"ind|ethanol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|modafinil": {
+"found": true,
+"conditions": [
+"Narcolepsy",
+"Obstructive sleep apnea",
+"Shift work disorder"
+],
+"nodes": [
+"28391",
+"30491"
+]
+},
+"ind|linezolid": {
+"found": true,
+"conditions": [
+"Nosocomial pneumonia",
+"Community-acquired pneumonia",
+"Complicated skin and skin structure infections",
+"Diabetic foot infections",
+"Uncomplicated skin and skin structure infections",
+"Vancomycin-resistant Enterococcus faecium infections"
+],
+"nodes": []
+},
+"ind|benzodiazepine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|acetoacetic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|diazepam": {
+"found": true,
+"conditions": [
+"Anxiety disorders",
+"Anxiety",
+"Acute alcohol withdrawal",
+"Acute agitation",
+"Tremor",
+"Delirium tremens",
+"Hallucinosis",
+"Skeletal muscle spasm",
+"Spasticity",
+"Upper motor neuron disorders",
+"Cerebral palsy",
+"Paraplegia",
+"Athetosis",
+"Stiff-man syndrome",
+"Convulsive disorders"
+],
+"nodes": [
+"22680",
+"23101",
+"27658",
+"27933",
+"33667",
+"35641",
+"37226",
+"84019",
+"85118"
+]
+},
+"ind|trihexyphenidyl": {
+"found": true,
+"conditions": [
+"Parkinsonism",
+"Postencephalitic parkinsonism",
+"Arteriosclerotic parkinsonism",
+"Idiopathic parkinsonism",
+"Extrapyramidal disorders"
+],
+"nodes": [
+"23153"
+]
+},
+"ind|propranolol": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Angina pectoris",
+"Atrial fibrillation",
+"Myocardial infarction",
+"Migraine",
+"Essential tremor",
+"Hypertrophic subaortic stenosis",
+"Pheochromocytoma"
+],
+"nodes": [
+"31122",
+"33618",
+"33733",
+"36035",
+"38478",
+"83824",
+"84361"
+]
+},
+"ind|indinavir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|triamterene": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Edema",
+"Hypokalemia",
+"Cardiac arrhythmias"
+],
+"nodes": [
+"22262",
+"36035"
+]
+},
+"ind|fentanyl": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|imipenem": {
+"found": true,
+"conditions": [
+"Lower respiratory tract infections",
+"Urinary tract infections",
+"Intra-abdominal infections",
+"Gynecologic infections",
+"Bacterial septicemia",
+"Bone and joint infections",
+"Skin and skin structure infections",
+"Endocarditis"
+],
+"nodes": [
+"33670",
+"36322"
+]
+},
+"ind|betaxolol": {
+"found": true,
+"conditions": [
+"ocular hypertension",
+"chronic open-angle glaucoma"
+],
+"nodes": [
+"83830"
+]
+},
+"ind|cefazolin": {
+"found": true,
+"conditions": [
+"Respiratory Tract Infections",
+"Urinary Tract Infections",
+"Skin and Skin Structure Infections",
+"Biliary Tract Infections",
+"Bone and Joint Infections",
+"Prostatitis",
+"Epididymitis",
+"Septicemia",
+"Endocarditis",
+"Perioperative Prophylaxis"
+],
+"nodes": [
+"23007",
+"33670",
+"36243",
+"36258",
+"36322"
+]
+},
+"ind|prilocaine": {
+"found": true,
+"conditions": [
+"pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|allopurinol": {
+"found": true,
+"conditions": [
+"Primary gout",
+"Secondary gout",
+"Hyperuricemia associated with leukemia",
+"Hyperuricemia associated with lymphoma",
+"Hyperuricemia associated with solid tumor malignancies",
+"Recurrent calcium oxalate calculi"
+],
+"nodes": [
+"83790",
+"95146"
+]
+},
+"ind|diltiazem": {
+"found": true,
+"conditions": [
+"hypertension",
+"chronic stable angina",
+"angina due to coronary artery spasm"
+],
+"nodes": [
+"36035",
+"83962"
+]
+},
+"ind|cobalamin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|spiramycin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|montelukast": {
+"found": true,
+"conditions": [
+"Asthma",
+"Exercise-induced bronchoconstriction",
+"Seasonal allergic rhinitis",
+"Perennial allergic rhinitis"
+],
+"nodes": [
+"33675"
+]
+},
+"ind|hydrocortisone": {
+"found": true,
+"conditions": [
+"eczema",
+"psoriasis",
+"poison ivy",
+"poison oak",
+"poison sumac",
+"insect bites",
+"contact dermatitis",
+"seborrheic dermatitis",
+"anal itching",
+"genital itching"
+],
+"nodes": [
+"22550",
+"33651",
+"37770",
+"38024",
+"97460"
+]
+},
+"ind|benzylpenicillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|aminophylline": {
+"found": true,
+"conditions": [
+"Asthma",
+"Emphysema",
+"Chronic bronchitis"
+],
+"nodes": [
+"26403",
+"33675"
+]
+},
+"ind|haloperidol": {
+"found": true,
+"conditions": [
+"Psychotic disorders",
+"Tourette's Disorder",
+"Severe behavior problems in children",
+"Hyperactive children with conduct disorders"
+],
+"nodes": [
+"31283",
+"33572",
+"97052"
+]
+},
+"ind|zinc": {
+"found": true,
+"conditions": [
+"diaper rash",
+"chafed skin",
+"irritated skin"
+],
+"nodes": [
+"36924",
+"98972"
+]
+},
+"ind|terbutaline": {
+"found": true,
+"conditions": [
+"Asthma",
+"Bronchospasm",
+"Bronchitis",
+"Emphysema"
+],
+"nodes": [
+"26403",
+"33675",
+"37830"
+]
+},
+"ind|thiamine": {
+"found": true,
+"conditions": [
+"thiamine deficiency",
+"beriberi",
+"dry beriberi",
+"wet beriberi",
+"Wernicke's encephalopathy",
+"infantile beriberi",
+"cardiovascular disease due to thiamine deficiency",
+"neuritis of pregnancy"
+],
+"nodes": [
+"83811"
+]
+},
+"ind|methylphenidate": {
+"found": true,
+"conditions": [
+"Attention Deficit Hyperactivity Disorder"
+],
+"nodes": [
+"27921"
+]
+},
+"ind|pirbuterol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|ribavirin": {
+"found": true,
+"conditions": [
+"Chronic Hepatitis C"
+],
+"nodes": [
+"83799"
+]
+},
+"ind|amantadine": {
+"found": true,
+"conditions": [
+"Influenza A",
+"Parkinsonism",
+"Drug-induced extrapyramidal reactions",
+"Idiopathic Parkinson's disease",
+"Postencephalitic parkinsonism",
+"Symptomatic parkinsonism following carbon monoxide intoxication",
+"Parkinsonism associated with cerebral arteriosclerosis"
+],
+"nodes": [
+"23153",
+"32705",
+"37766"
+]
+},
+"ind|glycine": {
+"found": true,
+"conditions": [
+"mental fatigue",
+"impaired concentration",
+"decreased energy",
+"chronic fatigue"
+],
+"nodes": [
+"25620"
+]
+},
+"ind|phenylephrine": {
+"found": true,
+"conditions": [
+"headache",
+"nasal congestion",
+"sinus congestion",
+"sore throat",
+"cough",
+"fever"
+],
+"nodes": [
+"22952",
+"23002",
+"26160",
+"39609"
+]
+},
+"ind|vancomycin": {
+"found": true,
+"conditions": [
+"methicillin-resistant staphylococcal infections",
+"staphylococcal endocarditis",
+"septicemia",
+"bone infections",
+"lower respiratory tract infections",
+"skin and skin structure infections",
+"endocarditis caused by S. viridans",
+"endocarditis caused by S. bovis",
+"endocarditis caused by enterococci",
+"diphtheroid endocarditis",
+"early-onset prosthetic valve endocarditis",
+"antibiotic-associated pseudomembranous colitis",
+"staphylococcal enterocolitis"
+],
+"nodes": [
+"33588",
+"83939"
+]
+},
+"ind|calcium gluconate": {
+"found": true,
+"conditions": [
+"acute symptomatic hypocalcemia"
+],
+"nodes": []
+},
+"heparin": {
+"found": true,
+"conditions": [
+"Heparin-induced thrombocytopenia",
+"Heparin-induced thrombocytopenia and thrombosis",
+"Inability to perform suitable blood coagulation tests",
+"Uncontrolled active bleeding state (except when due to disseminated intravascular coagulation)",
+"Severe thrombocytopenia"
+],
+"nodes": [
+"27626",
+"32563",
+"92868"
+]
+},
+"hydroxychloroquine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"beta blockers": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"mitotane": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"dexamethasone": {
+"found": true,
+"conditions": [
+"systemic fungal infections"
+],
+"nodes": [
+"35526"
+]
+},
+"acetazolamide": {
+"found": true,
+"conditions": [
+"Hyponatremia",
+"Hypokalemia",
+"Renal disease",
+"Liver disease",
+"Suprarenal gland failure",
+"Hyperchloremic acidosis",
+"Cirrhosis",
+"Chronic noncongestive angle-closure glaucoma"
+],
+"nodes": [
+"22744",
+"23873",
+"32384",
+"35565",
+"36260",
+"84363"
+]
+},
+"gentamicin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"diphenoxylate": {
+"found": true,
+"conditions": [
+"Pediatric patients less than 6 years of age",
+"Diarrhea associated with pseudomembranous enterocolitis (Clostridium difficile)",
+"Diarrhea associated with other enterotoxin-producing bacteria",
+"Obstructive jaundice"
+],
+"nodes": [
+"83922"
+]
+},
+"metoprolol": {
+"found": true,
+"conditions": [
+"severe bradycardia",
+"second-or third-degree heart block",
+"cardiogenic shock",
+"systolic blood pressure <100",
+"decompensated heart failure",
+"sick sinus syndrome"
+],
+"nodes": [
+"22846",
+"25469",
+"38958",
+"84394"
+]
+},
+"diclofenac": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"propranolol": {
+"found": true,
+"conditions": [
+"cardiogenic shock",
+"sinus bradycardia",
+"greater than first degree block",
+"bronchial asthma"
+],
+"nodes": [
+"84394",
+"84940",
+"94293"
+]
+},
+"morphine": {
+"found": true,
+"conditions": [
+"Significant respiratory depression",
+"Acute or severe bronchial asthma",
+"Gastrointestinal obstruction",
+"Paralytic ileus"
+],
+"nodes": [
+"23942",
+"83874",
+"96932"
+]
+},
+"bisphosphonates": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"furosemide": {
+"found": true,
+"conditions": [
+"anuria"
+],
+"nodes": [
+"83806"
+]
+},
+"naproxen": {
+"found": true,
+"conditions": [
+"Asthma",
+"Urticaria",
+"Coronary artery bypass graft surgery"
+],
+"nodes": [
+"32231",
+"33675"
+]
+},
+"laxatives": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"succinylcholine": {
+"found": true,
+"conditions": [
+"Skeletal muscle myopathies",
+"Major burns",
+"Multiple trauma",
+"Extensive denervation of skeletal muscle",
+"Upper motor neuron injury",
+"Malignant hyperthermia"
+],
+"nodes": []
+},
+"insulin": {
+"found": true,
+"conditions": [
+"hypoglycemia"
+],
+"nodes": [
+"83885"
+]
+},
+"ferrous gluconate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ferrous fumarate": {
+"found": true,
+"conditions": [
+"hemosiderosis",
+"hemochromatosis",
+"hemolytic anemias",
+"pernicious anemia"
+],
+"nodes": [
+"28176",
+"29820",
+"36172",
+"37183"
+]
+},
+"erythropoietin": {
+"found": true,
+"conditions": [
+"Uncontrolled hypertension",
+"Pure red cell aplasia (PRCA) that begins after treatment with PROCRIT or other erythropoietin protein drugs",
+"Neonates",
+"Infants",
+"Pregnancy",
+"Lactation"
+],
+"nodes": [
+"35639",
+"36032",
+"36035",
+"39140"
+]
+},
+"iron": {
+"found": true,
+"conditions": [
+"hemosiderosis",
+"hemochromatosis",
+"hemolytic anemias",
+"pernicious anemia"
+],
+"nodes": [
+"28176",
+"29820",
+"36172",
+"37183"
+]
+},
+"doxorubicin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cisplatin": {
+"found": true,
+"conditions": [
+"Renal impairment",
+"Myelosuppression",
+"Hearing impairment"
+],
+"nodes": [
+"22304"
+]
+},
+"ifosfamide": {
+"found": true,
+"conditions": [
+"Urinary outflow obstruction"
+],
+"nodes": []
+},
+"etoposide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"vincristine": {
+"found": true,
+"conditions": [
+"Charcot\u2013Marie\u2013Tooth syndrome, demyelinating form"
+],
+"nodes": [
+"27530"
+]
+},
+"dactinomycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"daunorubicin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rubella virus vaccine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"rasagiline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"chlorambucil": {
+"found": true,
+"conditions": [
+"prior resistance to the agent"
+],
+"nodes": []
+},
+"mycophenolate mofetil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rituximab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"labetalol": {
+"found": true,
+"conditions": [
+"Bronchial asthma",
+"Overt cardiac failure",
+"Greater-than-first-degree heart block",
+"Cardiogenic shock",
+"Severe bradycardia",
+"Severe and prolonged hypotension",
+"Obstructive airway disease"
+],
+"nodes": [
+"22846",
+"25469",
+"37659",
+"84394"
+]
+},
+"omalizumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"sotalol": {
+"found": true,
+"conditions": [
+"Sinus bradycardia",
+"Sick sinus syndrome",
+"Second degree AV block",
+"Third degree AV block",
+"Congenital long QT syndrome",
+"Acquired long QT syndrome",
+"Cardiogenic shock",
+"Decompensated heart failure",
+"Hypokalemia",
+"Bronchial asthma",
+"Bronchospastic conditions",
+"Baseline QT interval >450 msec"
+],
+"nodes": [
+"23928",
+"23934",
+"25469",
+"38958",
+"84394",
+"84940"
+]
+},
+"alprostadil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"benzylpenicillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ceftriaxone": {
+"found": true,
+"conditions": [
+"Premature neonates up to a post-menstrual age of 41 weeks",
+"Hyperbilirubinemic neonates",
+"Neonates requiring calcium-containing IV solutions"
+],
+"nodes": []
+},
+"salbutamol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"terbutaline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"indacaterol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"olodaterol": {
+"found": true,
+"conditions": [
+"Asthma"
+],
+"nodes": [
+"33675"
+]
+},
+"vilanterol": {
+"found": true,
+"conditions": [
+"Asthma"
+],
+"nodes": [
+"33675"
+]
+},
+"etanercept": {
+"found": true,
+"conditions": [
+"sepsis"
+],
+"nodes": []
+},
+"caspofungin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"anidulafungin": {
+"found": true,
+"conditions": [
+"Hereditary Fructose Intolerance"
+],
+"nodes": []
+},
+"phenylpropanolamine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"tofacitinib": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"abatacept": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"certolizumab pegol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"infliximab": {
+"found": true,
+"conditions": [
+"moderate or severe heart failure"
+],
+"nodes": [
+"37659"
+]
+},
+"alefacept": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"efalizumab": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"sulfasalazine": {
+"found": true,
+"conditions": [
+"Intestinal obstruction",
+"Urinary obstruction",
+"Porphyria"
+],
+"nodes": [
+"36707",
+"36785",
+"37044"
+]
+},
+"tocilizumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ginkgo biloba": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"glucosamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"amitriptyline": {
+"found": true,
+"conditions": [
+"Acute recovery phase following myocardial infarction"
+],
+"nodes": []
+},
+"ofloxacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tetracycline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"amikacin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bedaquiline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|colchicine": {
+"found": true,
+"conditions": [
+"Gout",
+"Familial Mediterranean fever"
+],
+"nodes": [
+"32202",
+"83790"
+]
+},
+"zonisamide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tiagabine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ezogabine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|zonisamide": {
+"found": true,
+"conditions": [
+"partial seizures"
+],
+"nodes": []
+},
+"aliskiren": {
+"found": true,
+"conditions": [
+"Diabetes mellitus"
+],
+"nodes": [
+"33575"
+]
+},
+"ind|aliskiren": {
+"found": true,
+"conditions": [
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|potassium iodide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|ularitide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ropinirole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cefazolin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"epinephrine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"lanreotide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|lanreotide": {
+"found": true,
+"conditions": [
+"Acromegaly",
+"Gastroenteropancreatic neuroendocrine tumors",
+"Carcinoid syndrome"
+],
+"nodes": [
+"32847",
+"33104"
+]
+},
+"desmopressin": {
+"found": true,
+"conditions": [
+"Moderate to severe renal impairment",
+"Hyponatremia",
+"History of hyponatremia"
+],
+"nodes": [
+"84363"
+]
+},
+"ind|desmopressin": {
+"found": true,
+"conditions": [
+"Central diabetes insipidus",
+"Temporary polyuria and polydipsia following head trauma or surgery in the pituitary region",
+"Primary nocturnal enuresis"
+],
+"nodes": [
+"27985",
+"32772"
+]
+},
+"ind|demeclocycline": {
+"found": true,
+"conditions": [
+"Rocky Mountain spotted fever",
+"Typhus fever",
+"Q fever",
+"Rickettsialpox",
+"Tick fevers",
+"Respiratory tract infections",
+"Lymphogranuloma venereum",
+"Psittacosis",
+"Trachoma",
+"Inclusion conjunctivitis",
+"Nongonococcal urethritis",
+"Relapsing fever",
+"Chancroid",
+"Plague",
+"Tularemia",
+"Cholera",
+"Campylobacter fetus infections",
+"Brucellosis",
+"Bartonellosis",
+"Granuloma inguinale",
+"Escherichia coli infections",
+"Enterobacter aerogenes infections",
+"Shigella species infections",
+"Acinetobacter species infections",
+"Haemophilus influenzae respiratory tract infections",
+"Klebsiella species respiratory tract infections",
+"Klebsiella species urinary tract infections",
+"Streptococcus pneumoniae upper respiratory infections",
+"Staphylococcus aureus skin and skin structure infections",
+"Uncomplicated urethritis",
+"Gonococcal infections",
+"Syphilis",
+"Yaws",
+"Listeriosis",
+"Anthrax",
+"Vincent\u2019s infection",
+"Actinomycosis",
+"Clostridial diseases",
+"Acute intestinal amebiasis",
+"Severe acne"
+],
+"nodes": [
+"23007",
+"32626",
+"32932",
+"32949",
+"32959",
+"32999",
+"33193",
+"33297",
+"33332",
+"33703",
+"35601",
+"35844",
+"35983",
+"36007",
+"37640",
+"37862",
+"38100",
+"84006",
+"84007",
+"84009",
+"84077",
+"84078",
+"84079",
+"84081",
+"98924",
+"99519"
+]
+},
+"ketamine": {
+"found": true,
+"conditions": [
+"Conditions in which a significant elevation of blood pressure would constitute a serious hazard"
+],
+"nodes": [
+"94390"
+]
+},
+"ind|ketamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|phenoxybenzamine": {
+"found": true,
+"conditions": [
+"pheochromocytoma",
+"hypertension",
+"sweating"
+],
+"nodes": [
+"31122",
+"36035"
+]
+},
+"etomidate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|etomidate": {
+"found": true,
+"conditions": [
+"General anesthesia"
+],
+"nodes": []
+},
+"ind|clopidogrel": {
+"found": true,
+"conditions": [
+"Acute coronary syndrome",
+"Non-ST-segment elevation acute coronary syndrome",
+"Unstable angina",
+"Non-ST-elevation myocardial infarction",
+"ST-elevation myocardial infarction",
+"Recent myocardial infarction",
+"Recent stroke",
+"Peripheral arterial disease"
+],
+"nodes": [
+"39798",
+"83812",
+"84331"
+]
+},
+"ind|paclitaxel": {
+"found": true,
+"conditions": [
+"advanced carcinoma of the ovary",
+"node-positive breast cancer",
+"metastatic breast cancer",
+"non-small cell lung cancer",
+"AIDS-related Kaposi's sarcoma"
+],
+"nodes": []
+},
+"ind|prasugrel": {
+"found": true,
+"conditions": [
+"Acute coronary syndrome",
+"Unstable angina",
+"Non-ST-elevation myocardial infarction",
+"ST-elevation myocardial infarction"
+],
+"nodes": [
+"83812",
+"84331"
+]
+},
+"conivaptan": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"tolvaptan": {
+"found": true,
+"conditions": [
+"Significant liver impairment or injury",
+"Uncorrected abnormal blood sodium concentrations",
+"Inability to sense or respond to thirst",
+"Hypovolemia",
+"Uncorrected urinary outflow obstruction",
+"Anuria"
+],
+"nodes": [
+"83806",
+"84363",
+"88528"
+]
+},
+"ind|tolvaptan": {
+"found": true,
+"conditions": [
+"autosomal dominant polycystic kidney disease"
+],
+"nodes": []
+},
+"febuxostat": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"sodium bicarbonate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"potassium": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"piperacillin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"metronidazole": {
+"found": true,
+"conditions": [
+"Trichomoniasis during the first trimester of pregnancy",
+"Cockayne syndrome"
+],
+"nodes": [
+"27995"
+]
+},
+"ind|hydroxyurea": {
+"found": true,
+"conditions": [
+"Resistant chronic myeloid leukemia",
+"Locally advanced squamous cell carcinomas of the head and neck"
+],
+"nodes": []
+},
+"norepinephrine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"dopamine": {
+"found": true,
+"conditions": [
+"Pheochromocytoma"
+],
+"nodes": [
+"31122"
+]
+},
+"dobutamine": {
+"found": true,
+"conditions": [
+"idiopathic hypertrophic subaortic stenosis"
+],
+"nodes": [
+"28052"
+]
+},
+"nitroprusside": {
+"found": true,
+"conditions": [
+"Compensatory hypertension",
+"Aortic coarctation",
+"Arteriovenous shunting",
+"Inadequate cerebral circulation",
+"Moribund patients",
+"Leber\u2019s optic atrophy",
+"Tobacco amblyopia",
+"Acute congestive heart failure associated with reduced peripheral vascular resistance",
+"High-output heart failure",
+"Endotoxic sepsis"
+],
+"nodes": [
+"23028",
+"23887",
+"30612",
+"84138"
+]
+},
+"milrinone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|epinephrine": {
+"found": true,
+"conditions": [
+"Septic shock",
+"Hypotension"
+],
+"nodes": []
+},
+"aminophylline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ipratropium": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|tolterodine": {
+"found": true,
+"conditions": [
+"overactive bladder",
+"urge urinary incontinence",
+"urgency",
+"urinary frequency"
+],
+"nodes": [
+"84211"
+]
+},
+"ind|pyridoxine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"magnesium citrate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"levomilnacipran": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"polyethylene glycol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|levomilnacipran": {
+"found": true,
+"conditions": [
+"Major depressive disorder"
+],
+"nodes": [
+"38957"
+]
+},
+"ind|teriparatide": {
+"found": true,
+"conditions": [
+"Postmenopausal osteoporosis",
+"Primary osteoporosis in men",
+"Hypogonadal osteoporosis in men",
+"Glucocorticoid-induced osteoporosis"
+],
+"nodes": [
+"83776",
+"95291"
+]
+},
+"ind|polyethylene glycol": {
+"found": true,
+"conditions": [
+"eye dryness"
+],
+"nodes": [
+"35916"
+]
+},
+"hypromellose": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"polyvinyl alcohol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"methylcellulose": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pilocarpine": {
+"found": true,
+"conditions": [
+"uncontrolled asthma",
+"acute iritis",
+"narrow-angle glaucoma"
+],
+"nodes": [
+"33675",
+"37609"
+]
+},
+"cevimeline": {
+"found": true,
+"conditions": [
+"uncontrolled asthma",
+"acute iritis",
+"narrow-angle glaucoma"
+],
+"nodes": [
+"33675",
+"37609"
+]
+},
+"ind|hypromellose": {
+"found": true,
+"conditions": [
+"Dry eye"
+],
+"nodes": [
+"35916"
+]
+},
+"ind|methylcellulose": {
+"found": true,
+"conditions": [
+"constipation"
+],
+"nodes": [
+"33677"
+]
+},
+"thiamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|insulin human": {
+"found": true,
+"conditions": [
+"diabetes mellitus"
+],
+"nodes": [
+"33575"
+]
+},
+"clavulanic acid": {
+"found": true,
+"conditions": [
+"Cholestatic jaundice",
+"Hepatic dysfunction"
+],
+"nodes": []
+},
+"pertussis vaccine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|pertussis vaccine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"midazolam": {
+"found": true,
+"conditions": [
+"acute narrow-angle glaucoma",
+"premature infants"
+],
+"nodes": []
+},
+"d glucose": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"glucagon": {
+"found": true,
+"conditions": [
+"Pheochromocytoma",
+"Insulinoma",
+"Glucagonoma"
+],
+"nodes": [
+"31122",
+"32267"
+]
+},
+"diazoxide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|phenobarbital": {
+"found": true,
+"conditions": [
+"Insomnia",
+"Generalized seizures",
+"Partial seizures"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|d glucose": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|hydroxychloroquine": {
+"found": true,
+"conditions": [
+"Uncomplicated malaria",
+"Malaria prophylaxis",
+"Rheumatoid arthritis",
+"Systemic lupus erythematosus",
+"Chronic discoid lupus erythematosus"
+],
+"nodes": [
+"29078",
+"29182",
+"33128",
+"84030"
+]
+},
+"ind|glucagon": {
+"found": true,
+"conditions": [
+"severe hypoglycemia",
+"diabetes mellitus",
+"gastrointestinal motility"
+],
+"nodes": [
+"33575",
+"83885"
+]
+},
+"ind|scopolamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|levofloxacin": {
+"found": true,
+"conditions": [
+"Nosocomial pneumonia",
+"Community-acquired pneumonia",
+"Complicated skin and skin structure infections",
+"Uncomplicated skin and skin structure infections",
+"Abscesses",
+"Cellulitis",
+"Furuncles",
+"Impetigo",
+"Pyoderma",
+"Wound infections",
+"Chronic bacterial prostatitis",
+"Inhalational anthrax",
+"Plague",
+"Pneumonic plague",
+"Septicemic plague",
+"Complicated urinary tract infections",
+"Uncomplicated urinary tract infections",
+"Acute pyelonephritis",
+"Acute bacterial exacerbation of chronic bronchitis",
+"Acute bacterial sinusitis"
+],
+"nodes": [
+"32710",
+"33193",
+"35832",
+"36198",
+"36230",
+"38022",
+"84306",
+"84307",
+"96273"
+]
+},
+"ind|indomethacin": {
+"found": true,
+"conditions": [
+"Rheumatoid arthritis",
+"Ankylosing spondylitis",
+"Osteoarthritis",
+"Bursitis",
+"Tendinitis",
+"Gouty arthritis"
+],
+"nodes": [
+"29078",
+"33609",
+"35992",
+"36272",
+"39820",
+"83790"
+]
+},
+"ind|hydrochlorothiazide": {
+"found": true,
+"conditions": [
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|acetazolamide": {
+"found": true,
+"conditions": [
+"Edema due to congestive heart failure",
+"Drug-induced edema",
+"Centrencephalic epilepsies",
+"Chronic simple (open-angle) glaucoma",
+"Secondary glaucoma",
+"Acute angle-closure glaucoma",
+"Acute mountain sickness"
+],
+"nodes": [
+"29229",
+"36398",
+"99047"
+]
+},
+"ind|diphenoxylate": {
+"found": true,
+"conditions": [
+"diarrhea"
+],
+"nodes": []
+},
+"ind|prednisone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|diclofenac": {
+"found": true,
+"conditions": [
+"Arthritis"
+],
+"nodes": [
+"22718"
+]
+},
+"ind|chloramphenicol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|naproxen": {
+"found": true,
+"conditions": [
+"rheumatoid arthritis",
+"osteoarthritis",
+"ankylosing spondylitis",
+"polyarticular juvenile idiopathic arthritis",
+"tendonitis",
+"bursitis",
+"acute gout",
+"pain",
+"primary dysmenorrhea"
+],
+"nodes": [
+"22982",
+"29078",
+"33609",
+"36272",
+"39820",
+"83790",
+"84362"
+]
+},
+"ind|metformin": {
+"found": true,
+"conditions": [
+"type 2 diabetes mellitus"
+],
+"nodes": [
+"28208"
+]
+},
+"fludrocortisone": {
+"found": true,
+"conditions": [
+"systemic fungal infections"
+],
+"nodes": [
+"35526"
+]
+},
+"ind|mitotane": {
+"found": true,
+"conditions": [
+"adrenocortical carcinoma"
+],
+"nodes": []
+},
+"ind|progabide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|emtricitabine": {
+"found": true,
+"conditions": [
+"human immunodeficiency virus type 1 (HIV-1) infection"
+],
+"nodes": []
+},
+"ind|pyridostigmine": {
+"found": true,
+"conditions": [
+"myasthenia gravis"
+],
+"nodes": [
+"31650"
+]
+},
+"ind|danazol": {
+"found": true,
+"conditions": [
+"Endometriosis",
+"Hereditary angioedema"
+],
+"nodes": [
+"29854",
+"33680"
+]
+},
+"ind|cholecystokinin": {
+"found": true,
+"conditions": [
+"sadness",
+"fatigue"
+],
+"nodes": [
+"25620"
+]
+},
+"carboprost tromethamine": {
+"found": true,
+"conditions": [
+"Acute pelvic inflammatory disease",
+"Active cardiac disease",
+"Pulmonary disease",
+"Renal disease",
+"Hepatic disease"
+],
+"nodes": [
+"35565",
+"36260",
+"37161"
+]
+},
+"methylergometrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"tetanus immune globulin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"voretigene neparvovec": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"phenylbutazone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"rasburicase": {
+"found": true,
+"conditions": [
+"G6PD deficiency",
+"hemolytic reactions",
+"methemoglobinemia"
+],
+"nodes": [
+"36372",
+"39480"
+]
+},
+"bleomycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tamoxifen": {
+"found": true,
+"conditions": [
+"Deep Vein Thrombosis",
+"Pulmonary Embolus"
+],
+"nodes": [
+"23178",
+"33699"
+]
+},
+"reserpine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"glucocorticoids": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"tretinoin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"gallamine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"sympathomimetics": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"interferon alpha": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ritodrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"bexarotene": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"alteplase": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"aminoglycosides": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"thioridazine": {
+"found": true,
+"conditions": [
+"Congenital long QT syndrome",
+"Cardiac arrhythmias",
+"Severe central nervous system depression",
+"Comatose states",
+"Hypertensive heart disease",
+"Hypotensive heart disease"
+],
+"nodes": [
+"22831",
+"27326",
+"33727",
+"95477"
+]
+},
+"atracurium": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ferric oxide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ergotamine": {
+"found": true,
+"conditions": [
+"Peripheral vascular disease",
+"Coronary heart disease",
+"Hypertension",
+"Impaired hepatic function",
+"Impaired renal function",
+"Sepsis",
+"Pregnancy"
+],
+"nodes": [
+"35565",
+"35639",
+"35931",
+"36035",
+"36187",
+"36253"
+]
+},
+"cisapride": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"thiazolidinedione": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"quinine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pseudoephedrine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"sulfonamides": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"vitamin d": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"yohimbine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"diclofenamide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"foscarnet": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ephedrine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"nitrous oxide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"deferoxamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"warfarin": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Hemorrhagic tendencies",
+"Blood dyscrasias",
+"Recent or contemplated surgery of the central nervous system",
+"Recent or contemplated eye surgery",
+"Traumatic surgery",
+"Active ulceration of the gastrointestinal tract",
+"Active ulceration of the genitourinary tract",
+"Active ulceration of the respiratory tract",
+"Central nervous system hemorrhage",
+"Cerebral aneurysms",
+"Dissecting aorta",
+"Pericarditis",
+"Pericardial effusions",
+"Bacterial endocarditis",
+"Threatened abortion",
+"Eclampsia",
+"Preeclampsia",
+"Malignant hypertension"
+],
+"nodes": [
+"23877",
+"33512",
+"33673",
+"35639",
+"35930",
+"35955",
+"36048",
+"36158",
+"38047",
+"39065",
+"39269",
+"92868",
+"95682"
+]
+},
+"gonadorelin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"isoprenaline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"bisacodyl": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"meglumine antimoniate": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"valaciclovir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"hydroxyprogesterone caproate": {
+"found": true,
+"conditions": [
+"Carcinoma of the breast",
+"Hormone-sensitive cancer",
+"Abnormal vaginal bleeding",
+"Liver disease",
+"Liver dysfunction",
+"Missed abortion",
+"Thrombotic disorders",
+"Thromboembolic disorders"
+],
+"nodes": [
+"35565",
+"35766",
+"36691",
+"93477",
+"97053"
+]
+},
+"somatostatin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"dapsone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"clofazimine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"minocycline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cetirizine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"loratadine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"orciprenaline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"carboplatin": {
+"found": true,
+"conditions": [
+"Severe bone marrow depression",
+"Significant bleeding"
+],
+"nodes": [
+"28969"
+]
+},
+"paclitaxel": {
+"found": true,
+"conditions": [
+"Neutropenia"
+],
+"nodes": [
+"36104"
+]
+},
+"levothyroxine": {
+"found": true,
+"conditions": [
+"Adrenal Insufficiency"
+],
+"nodes": [
+"32384"
+]
+},
+"tacrolimus": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"pimecrolimus": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"theophylline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"aclidinium": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"glycopyrronium": {
+"found": true,
+"conditions": [
+"Glaucoma",
+"Paralytic ileus",
+"Unstable cardiovascular status in acute hemorrhage",
+"Severe ulcerative colitis",
+"Toxic megacolon",
+"Myasthenia gravis",
+"Sjogren's syndrome"
+],
+"nodes": [
+"28764",
+"29229",
+"31650",
+"37785",
+"83874",
+"83877"
+]
+},
+"tiotropium": {
+"found": true,
+"conditions": [
+"Asthma"
+],
+"nodes": [
+"33675"
+]
+},
+"salmeterol": {
+"found": true,
+"conditions": [
+"Status Asthmaticus",
+"Asthma requiring intensive measures"
+],
+"nodes": [
+"96932"
+]
+},
+"beclomethasone dipropionate": {
+"found": true,
+"conditions": [
+"Status asthmaticus"
+],
+"nodes": [
+"96932"
+]
+},
+"trihexyphenidyl": {
+"found": true,
+"conditions": [
+"Narrow Angle Glaucoma"
+],
+"nodes": [
+"36398"
+]
+},
+"cefotaxime": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"mercaptopurine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ribavirin": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Autoimmune hepatitis",
+"Hemoglobinopathies",
+"Renal impairment"
+],
+"nodes": [
+"33348",
+"35639",
+"36040"
+]
+},
+"interferon alfa": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"micafungin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tetrabenazine": {
+"found": true,
+"conditions": [
+"Depression",
+"Hepatic impairment"
+],
+"nodes": [
+"35565",
+"38957"
+]
+},
+"clozapine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"quetiapine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cefalotin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"platinum": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"docetaxel": {
+"found": true,
+"conditions": [
+"Neutropenia"
+],
+"nodes": [
+"36104"
+]
+},
+"topotecan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"gemcitabine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|platinum": {
+"found": true,
+"conditions": [
+"pain",
+"minor swelling"
+],
+"nodes": [
+"22262",
+"22982"
+]
+},
+"boceprevir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"telaprevir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"simeprevir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"sofosbuvir": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"albendazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|albendazole": {
+"found": true,
+"conditions": [
+"Neurocysticercosis",
+"Cystic hydatid disease",
+"Cystic echinococcosis"
+],
+"nodes": [
+"33482",
+"35566"
+]
+},
+"folic acid": {
+"found": true,
+"conditions": [
+"Hemosiderosis",
+"Hemochromatosis",
+"Hemolytic anemia",
+"Pernicious anemia"
+],
+"nodes": [
+"28176",
+"29820",
+"36172",
+"37183"
+]
+},
+"ind|topiramate": {
+"found": true,
+"conditions": [
+"Epilepsy",
+"Partial-onset seizures",
+"Primary generalized tonic-clonic seizures",
+"Lennox-Gastaut syndrome",
+"Migraine"
+],
+"nodes": [
+"29865",
+"33733",
+"35641"
+]
+},
+"ind|rimonabant": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|naltrexone": {
+"found": true,
+"conditions": [
+"Alcohol Dependence",
+"Opioid Dependence"
+],
+"nodes": []
+},
+"sildenafil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"hydralazine": {
+"found": true,
+"conditions": [
+"Coronary Artery Disease",
+"Mitral Valve Disease",
+"Rheumatic Heart Disease"
+],
+"nodes": [
+"36137",
+"36187",
+"36433"
+]
+},
+"pravastatin": {
+"found": true,
+"conditions": [
+"Active liver disease",
+"Pregnancy",
+"Lactation"
+],
+"nodes": [
+"35565",
+"35639",
+"36032"
+]
+},
+"ind|ascorbic acid": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|sildenafil": {
+"found": true,
+"conditions": [
+"Erectile Dysfunction"
+],
+"nodes": [
+"37604"
+]
+},
+"ind|pravastatin": {
+"found": true,
+"conditions": [
+"Hypercholesterolemia",
+"Mixed Dyslipidemia",
+"Hypertriglyceridemia",
+"Primary Dysbetalipoproteinemia",
+"Heterozygous Familial Hypercholesterolemia",
+"Atherosclerotic Vascular Disease",
+"Coronary Heart Disease",
+"Myocardial Infarction",
+"Stroke",
+"Transient Ischemic Attack"
+],
+"nodes": [
+"33299",
+"33598",
+"33695",
+"35953",
+"36187",
+"36312",
+"83824",
+"85351"
+]
+},
+"teriflunomide": {
+"found": true,
+"conditions": [
+"Severe hepatic impairment",
+"Pregnancy"
+],
+"nodes": [
+"35639",
+"39531"
+]
+},
+"fingolimod": {
+"found": true,
+"conditions": [
+"Myocardial infarction",
+"Unstable angina",
+"Stroke",
+"Transient ischemic attack",
+"Decompensated heart failure",
+"Class III/IV heart failure",
+"Mobitz Type II second-degree AV block",
+"Third-degree AV block",
+"Sick sinus syndrome",
+"Cardiac arrhythmias"
+],
+"nodes": [
+"22831",
+"23928",
+"33598",
+"36312",
+"38958",
+"83812",
+"83824",
+"97046"
+]
+},
+"interferon beta 1a": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tizanidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|interferon alfa": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ergometrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"lovastatin": {
+"found": true,
+"conditions": [
+"Active liver disease"
+],
+"nodes": [
+"35565"
+]
+},
+"simvastatin": {
+"found": true,
+"conditions": [
+"Acute liver failure",
+"Decompensated cirrhosis"
+],
+"nodes": [
+"32928"
+]
+},
+"fluvastatin": {
+"found": true,
+"conditions": [
+"Active liver disease",
+"Pregnancy",
+"Lactation"
+],
+"nodes": [
+"35565",
+"35639",
+"36032"
+]
+},
+"sirolimus": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"atorvastatin": {
+"found": true,
+"conditions": [
+"Acute liver failure",
+"Decompensated cirrhosis"
+],
+"nodes": [
+"32928"
+]
+},
+"carbetocin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|somatostatin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|esmolol": {
+"found": true,
+"conditions": [
+"Supraventricular Tachycardia",
+"Atrial Fibrillation",
+"Atrial Flutter",
+"Noncompensatory Sinus Tachycardia",
+"Perioperative Tachycardia",
+"Perioperative Hypertension",
+"Intraoperative Tachycardia",
+"Intraoperative Hypertension",
+"Postoperative Tachycardia",
+"Postoperative Hypertension"
+],
+"nodes": [
+"23835",
+"33618",
+"33698"
+]
+},
+"melarsoprol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"pentamidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"suramin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"methylene blue": {
+"found": true,
+"conditions": [
+"Cardiac Arrhythmias",
+"Congestive Heart Failure",
+"Coronary Heart Disease",
+"Glaucoma",
+"Gastrointestinal Obstructive Disease",
+"Mitral Stenosis",
+"Myasthenia Gravis",
+"Obstructive Uropathy"
+],
+"nodes": [
+"22831",
+"29229",
+"31650",
+"36187",
+"36432",
+"36785",
+"39589",
+"99944"
+]
+},
+"ind|eflornithine": {
+"found": true,
+"conditions": [
+"Neuroblastoma, High-Risk"
+],
+"nodes": [
+"33188"
+]
+},
+"dextromethorphan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|fluoxetine": {
+"found": true,
+"conditions": [
+"Major Depressive Disorder",
+"Obsessive Compulsive Disorder",
+"Bulimia Nervosa",
+"Panic Disorder",
+"Bipolar I Disorder"
+],
+"nodes": [
+"28899",
+"38945",
+"38957",
+"86984"
+]
+},
+"perampanel": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"disopyramide": {
+"found": true,
+"conditions": [
+"Cardiogenic Shock",
+"Second-Degree Atrioventricular Block",
+"Third-Degree Atrioventricular Block",
+"Congenital Long QT Syndrome"
+],
+"nodes": [
+"23928",
+"25469",
+"27326",
+"84394"
+]
+},
+"ethanol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"fomepizole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ondansetron": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"hydroxyzine": {
+"found": true,
+"conditions": [
+"Pregnancy",
+"Prolonged QT interval"
+],
+"nodes": [
+"23934",
+"35639"
+]
+},
+"tocainide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"nifedipine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|ondansetron": {
+"found": true,
+"conditions": [
+"Nausea and Vomiting",
+"Cancer",
+"Postoperative Nausea and Vomiting"
+],
+"nodes": [
+"23157",
+"35612"
+]
+},
+"ind|fomepizole": {
+"found": true,
+"conditions": [
+"Ethylene Glycol Poisoning",
+"Methanol Poisoning"
+],
+"nodes": [
+"33019",
+"33020"
+]
+},
+"aminosalicylic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"neomycin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"phenformin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"hydrocortisone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"zidovudine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"didanosine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"adenosine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"edoxaban": {
+"found": true,
+"conditions": [
+"Active pathological bleeding"
+],
+"nodes": []
+},
+"apixaban": {
+"found": true,
+"conditions": [
+"Active pathological bleeding"
+],
+"nodes": []
+},
+"rivaroxaban": {
+"found": true,
+"conditions": [
+"Active pathological bleeding"
+],
+"nodes": []
+},
+"dabigatran": {
+"found": true,
+"conditions": [
+"Active pathological bleeding",
+"Mechanical prosthetic heart valve"
+],
+"nodes": []
+},
+"ind|edoxaban": {
+"found": true,
+"conditions": [
+"Atrial Fibrillation",
+"Deep Vein Thrombosis",
+"Pulmonary Embolism",
+"Stroke",
+"Systemic Embolism"
+],
+"nodes": [
+"23178",
+"33598",
+"33618",
+"33699"
+]
+},
+"denosumab": {
+"found": true,
+"conditions": [
+"Hypocalcemia",
+"Pregnancy"
+],
+"nodes": [
+"23057",
+"35639"
+]
+},
+"cinacalcet": {
+"found": true,
+"conditions": [
+"Hypocalcemia"
+],
+"nodes": [
+"23057"
+]
+},
+"ind|cinacalcet": {
+"found": true,
+"conditions": [
+"Secondary Hyperparathyroidism",
+"Hypercalcemia",
+"Parathyroid Carcinoma",
+"Primary Hyperparathyroidism",
+"Chronic Kidney Disease"
+],
+"nodes": [
+"29387",
+"33656",
+"36040"
+]
+},
+"pyridostigmine": {
+"found": true,
+"conditions": [
+"Mechanical intestinal obstruction",
+"Mechanical urinary obstruction",
+"Bronchial asthma"
+],
+"nodes": [
+"33675",
+"36785",
+"84392"
+]
+},
+"nadolol": {
+"found": true,
+"conditions": [
+"Bronchial Asthma",
+"Sinus Bradycardia",
+"Cardiogenic Shock",
+"Cardiac Failure"
+],
+"nodes": [
+"33675",
+"37659",
+"84394",
+"84940"
+]
+},
+"ind|tocainide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|amitriptyline": {
+"found": true,
+"conditions": [
+"Depression"
+],
+"nodes": [
+"38957"
+]
+},
+"sacubitril": {
+"found": true,
+"conditions": [
+"Angioedema"
+],
+"nodes": [
+"39540"
+]
+},
+"ind|lithium carbonate": {
+"found": true,
+"conditions": [
+"Bipolar I Disorder",
+"Manic Episodes",
+"Mixed Episodes"
+],
+"nodes": [
+"86984"
+]
+},
+"sapropterin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|sapropterin": {
+"found": true,
+"conditions": [
+"Phenylketonuria",
+"Hyperphenylalaninemia"
+],
+"nodes": [
+"31918"
+]
+},
+"dimercaprol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"edetic acid": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"succimer": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|dimercaprol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|succimer": {
+"found": true,
+"conditions": [
+"Lead poisoning"
+],
+"nodes": [
+"32274"
+]
+},
+"onasemnogene abeparvovec": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"risdiplam": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|cisplatin": {
+"found": true,
+"conditions": [
+"Testicular Cancer",
+"Ovarian Cancer",
+"Bladder Cancer"
+],
+"nodes": [
+"31477",
+"31756",
+"35616"
+]
+},
+"ind|tetrabenazine": {
+"found": true,
+"conditions": [
+"Huntington's disease"
+],
+"nodes": [
+"31245"
+]
+},
+"hydroxyurea": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"sucralfate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"perphenazine": {
+"found": true,
+"conditions": [
+"Coma",
+"Obtundation",
+"Blood dyscrasias",
+"Bone marrow depression",
+"Liver damage",
+"Subcortical brain damage",
+"Hypothalamic damage"
+],
+"nodes": [
+"28969",
+"33727",
+"36158",
+"99765"
+]
+},
+"parathyroid hormone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|calcium": {
+"found": true,
+"conditions": [
+"End Stage Renal Disease"
+],
+"nodes": [
+"36694"
+]
+},
+"calcium chloride": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bismuth subsalicylate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"potassium gluconate": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|loperamide": {
+"found": true,
+"conditions": [
+"Diarrhea",
+"Travelers' Diarrhea"
+],
+"nodes": []
+},
+"ind|crofelemer": {
+"found": true,
+"conditions": [
+"Diarrhea"
+],
+"nodes": []
+},
+"vitamin a": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"riboflavin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"dipyridamole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"raloxifene": {
+"found": true,
+"conditions": [
+"Venous thromboembolism",
+"Deep vein thrombosis",
+"Pulmonary embolism",
+"Retinal vein thrombosis",
+"Pregnancy"
+],
+"nodes": [
+"25753",
+"33699",
+"35639",
+"97053"
+]
+},
+"ind|raloxifene": {
+"found": true,
+"conditions": [
+"Osteoporosis",
+"Invasive breast cancer"
+],
+"nodes": [
+"29614"
+]
+},
+"omega 3 fatty acids": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"diltiazem": {
+"found": true,
+"conditions": [
+"Sick Sinus Syndrome",
+"AV Block Second Degree",
+"AV Block Third Degree",
+"Hypotension",
+"Acute Myocardial Infarction",
+"Pulmonary Congestion"
+],
+"nodes": [
+"23928",
+"25469",
+"38958",
+"83824",
+"83901"
+]
+},
+"amlodipine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|metoprolol": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Angina Pectoris",
+"Myocardial Infarction"
+],
+"nodes": [
+"36035",
+"83824",
+"84361"
+]
+},
+"leucovorin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"amisulpride": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"olanzapine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|amisulpride": {
+"found": true,
+"conditions": [
+"Postoperative nausea and vomiting"
+],
+"nodes": []
+},
+"ind|pimavanserin": {
+"found": true,
+"conditions": [
+"Parkinson's disease psychosis"
+],
+"nodes": []
+},
+"ind|amiloride": {
+"found": true,
+"conditions": [
+"Congestive heart failure",
+"Hypertension",
+"Hypokalemia"
+],
+"nodes": [
+"36035",
+"36432",
+"97548"
+]
+},
+"irbesartan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"perhexiline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|perhexiline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ivacaftor": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"crofelemer": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|sirolimus": {
+"found": true,
+"conditions": [
+"Organ rejection in renal transplant patients",
+"Lymphangioleiomyomatosis"
+],
+"nodes": [
+"29275"
+]
+},
+"lumacaftor": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|febuxostat": {
+"found": true,
+"conditions": [
+"Gout",
+"Hyperuricemia"
+],
+"nodes": [
+"83790",
+"85067"
+]
+},
+"ind|potassium citrate": {
+"found": true,
+"conditions": [
+"Renal Tubular Acidosis",
+"Hypocitraturic Calcium Oxalate Nephrolithiasis",
+"Uric Acid Lithiasis"
+],
+"nodes": [
+"27478"
+]
+},
+"ticarcillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"cefoxitin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"imipenem": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"meropenem": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ampicillin": {
+"found": true,
+"conditions": [
+"Cholestatic Jaundice",
+"Hepatic Dysfunction"
+],
+"nodes": [
+"83922"
+]
+},
+"ind|ticarcillin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|clavulanic acid": {
+"found": true,
+"conditions": [
+"Lower Respiratory Tract Infections",
+"Acute Bacterial Otitis Media",
+"Sinusitis",
+"Skin and Skin Structure Infections",
+"Urinary Tract Infections"
+],
+"nodes": [
+"23007",
+"36046",
+"36113",
+"36440",
+"37128"
+]
+},
+"ind|phenylbutazone": {
+"found": true,
+"conditions": [
+"weakness",
+"exhaustion",
+"abdominal cramps",
+"bloating",
+"vomiting"
+],
+"nodes": [
+"22323",
+"23157",
+"23158",
+"25620",
+"99450"
+]
+},
+"repaglinide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|bleomycin": {
+"found": true,
+"conditions": [
+"Squamous Cell Carcinoma",
+"Hodgkin's Lymphoma",
+"Non-Hodgkin's Lymphoma",
+"Embryonal Cell Carcinoma",
+"Choriocarcinoma",
+"Teratocarcinoma",
+"Malignant Pleural Effusion"
+],
+"nodes": [
+"29375",
+"35650",
+"37119",
+"37151",
+"89180",
+"95938"
+]
+},
+"niraparib": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|reserpine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"tolcapone": {
+"found": true,
+"conditions": [
+"Liver disease",
+"Rhabdomyolysis",
+"Hyperpyrexia"
+],
+"nodes": [
+"33612",
+"35565"
+]
+},
+"ind|tretinoin": {
+"found": true,
+"conditions": [
+"Acute promyelocytic leukemia"
+],
+"nodes": [
+"29361"
+]
+},
+"ind|gallamine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|ritodrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|bexarotene": {
+"found": true,
+"conditions": [
+"Cutaneous T-cell lymphoma"
+],
+"nodes": []
+},
+"ezetimibe": {
+"found": true,
+"conditions": [
+"Active liver disease"
+],
+"nodes": [
+"35565"
+]
+},
+"ind|alteplase": {
+"found": true,
+"conditions": [
+"Central Venous Catheter Occlusion"
+],
+"nodes": []
+},
+"tranexamic acid": {
+"found": true,
+"conditions": [
+"Subarachnoid hemorrhage",
+"Active intravascular clotting",
+"Cerebral edema",
+"Cerebral infarction"
+],
+"nodes": [
+"35849",
+"38040",
+"39532",
+"84424"
+]
+},
+"lactulose": {
+"found": true,
+"conditions": [
+"Galactosemia"
+],
+"nodes": [
+"27286"
+]
+},
+"rifaximin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"flumazenil": {
+"found": true,
+"conditions": [
+"Status Epilepticus",
+"Increased Intracranial Pressure",
+"Cyclic Antidepressant Overdose"
+],
+"nodes": [
+"83906",
+"85174"
+]
+},
+"naloxone": {
+"found": true,
+"conditions": [
+"Respiratory depression",
+"Bronchial asthma",
+"Gastrointestinal obstruction",
+"Paralytic ileus"
+],
+"nodes": [
+"23268",
+"23942",
+"33675",
+"83874"
+]
+},
+"ind|thioridazine": {
+"found": true,
+"conditions": [
+"Schizophrenia"
+],
+"nodes": [
+"28313"
+]
+},
+"testosterone": {
+"found": true,
+"conditions": [
+"Breast Cancer",
+"Prostate Cancer"
+],
+"nodes": [
+"35966",
+"36691"
+]
+},
+"levetiracetam": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|atracurium": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|iron": {
+"found": true,
+"conditions": [
+"Iron deficiency anemia",
+"Folate deficiency anemia",
+"Folic acid deficiency"
+],
+"nodes": [
+"84087"
+]
+},
+"vitamin e": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"liraglutide": {
+"found": true,
+"conditions": [
+"Medullary thyroid carcinoma",
+"Multiple Endocrine Neoplasia syndrome type 2"
+],
+"nodes": [
+"28426"
+]
+},
+"obeticholic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|cisapride": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"flecainide": {
+"found": true,
+"conditions": [
+"Second-degree atrioventricular block",
+"Third-degree atrioventricular block",
+"Bifascicular block",
+"Cardiogenic shock"
+],
+"nodes": [
+"23928",
+"25469",
+"84394"
+]
+},
+"ind|busulfan": {
+"found": true,
+"conditions": [
+"Chronic Myelogenous Leukemia"
+],
+"nodes": [
+"86289"
+]
+},
+"clomifene": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"letrozole": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"ind|doxorubicin": {
+"found": true,
+"conditions": [
+"Ovarian Cancer",
+"AIDS-related Kaposi\u2019s Sarcoma",
+"Multiple Myeloma"
+],
+"nodes": [
+"31477",
+"86797",
+"99253"
+]
+},
+"ind|quinine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|pseudoephedrine": {
+"found": true,
+"conditions": [
+"Common Cold",
+"Hay Fever",
+"Upper Respiratory Allergies",
+"Nasal Congestion",
+"Sinus Congestion"
+],
+"nodes": [
+"37888",
+"83897",
+"84429"
+]
+},
+"ind|phenylpropanolamine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|penicillamine": {
+"found": true,
+"conditions": [
+"Wilson's disease",
+"cystinuria",
+"rheumatoid arthritis"
+],
+"nodes": [
+"28811",
+"29078",
+"31502"
+]
+},
+"ind|yohimbine": {
+"found": true,
+"conditions": [
+"Hyposexuality",
+"Fatigue",
+"Anxiety Disorder",
+"Exhaustion"
+],
+"nodes": [
+"25620",
+"27933",
+"84296"
+]
+},
+"sertraline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|diclofenamide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"l glutamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"voxelotor": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ursodeoxycholic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|foscarnet": {
+"found": true,
+"conditions": [
+"CMV retinitis",
+"Mucocutaneous acyclovir-resistant HSV infections"
+],
+"nodes": [
+"84051"
+]
+},
+"ind|ephedrine": {
+"found": true,
+"conditions": [
+"Hypotension"
+],
+"nodes": []
+},
+"ind|sotalol": {
+"found": true,
+"conditions": [
+"Ventricular Arrhythmias",
+"Atrial Fibrillation",
+"Atrial Flutter",
+"Ventricular Tachycardia"
+],
+"nodes": [
+"23728",
+"33618",
+"33698",
+"37769"
+]
+},
+"ind|nitrous oxide": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|deferoxamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"benzodiazepine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|ergotamine": {
+"found": true,
+"conditions": [
+"Migraine",
+"Vascular headache",
+"Histaminic cephalalgia"
+],
+"nodes": [
+"33733",
+"89187"
+]
+},
+"ind|tetracycline": {
+"found": true,
+"conditions": [
+"Upper respiratory tract infections",
+"Lower respiratory tract infections",
+"Skin and soft tissue infections",
+"Rocky Mountain spotted fever",
+"Typhus",
+"Q fever",
+"Rickettsialpox",
+"Psittacosis",
+"Urethral infections",
+"Endocervical infections",
+"Rectal infections",
+"Inclusion conjunctivitis",
+"Trachoma",
+"Lymphogranuloma venereum",
+"Granuloma inguinale",
+"Relapsing fever",
+"Bartonellosis",
+"Chancroid",
+"Tularemia",
+"Plague",
+"Cholera",
+"Brucellosis",
+"Intestinal amebiasis",
+"Urinary tract infections",
+"Acne",
+"Syphilis",
+"Yaws",
+"Vincent's infection",
+"Gonorrhea",
+"Anthrax",
+"Listeriosis",
+"Actinomycosis",
+"Clostridial infections"
+],
+"nodes": [
+"32626",
+"32932",
+"32949",
+"32959",
+"33193",
+"33297",
+"33332",
+"33703",
+"35552",
+"35588",
+"35601",
+"35844",
+"35983",
+"36007",
+"36322",
+"37640",
+"37815",
+"37862",
+"38100",
+"39501",
+"84006",
+"84007",
+"84010",
+"84073",
+"84077",
+"84078",
+"84079",
+"84081"
+]
+},
+"ind|gonadorelin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"risperidone": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"aripiprazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"dornase alfa": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"acetylcysteine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|isoprenaline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|bisacodyl": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cefepime": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"tazobactam": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|ferric oxide": {
+"found": true,
+"conditions": [
+"Burns",
+"Sunburn",
+"Cuts",
+"Scrapes",
+"Insect bites",
+"Skin irritations",
+"Rashes",
+"Poison ivy",
+"Poison oak",
+"Poison sumac"
+],
+"nodes": [
+"33649",
+"36924",
+"83759",
+"97460"
+]
+},
+"ind|vitamin d": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|nitroprusside": {
+"found": true,
+"conditions": [
+"Hypertensive crisis",
+"Acute congestive heart failure"
+],
+"nodes": [
+"36432",
+"94390"
+]
+},
+"ind|codeine": {
+"found": true,
+"conditions": [
+"Pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|ropivacaine": {
+"found": true,
+"conditions": [
+"surgery",
+"acute pain",
+"cesarean section",
+"postoperative pain",
+"labor pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|bupivacaine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|bromocriptine": {
+"found": true,
+"conditions": [
+"Hyperprolactinemia",
+"Amenorrhea",
+"Galactorrhea",
+"Infertility",
+"Hypogonadism",
+"Prolactinoma",
+"Acromegaly",
+"Parkinson's Disease"
+],
+"nodes": [
+"23415",
+"28547",
+"31848",
+"32847",
+"33574",
+"36453",
+"39081"
+]
+},
+"ind|terbinafine": {
+"found": true,
+"conditions": [
+"Onychomycosis",
+"Tinea unguium"
+],
+"nodes": [
+"83929",
+"89188"
+]
+},
+"ind|dextroamphetamine": {
+"found": true,
+"conditions": [
+"Attention Deficit Hyperactivity Disorder"
+],
+"nodes": [
+"27921"
+]
+},
+"ind|methadone": {
+"found": true,
+"conditions": [
+"Pain",
+"Opioid dependence"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|dicloxacillin": {
+"found": true,
+"conditions": [
+"Staphylococcal infections"
+],
+"nodes": [
+"37787"
+]
+},
+"ind|acetylcholine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|ceftaroline fosamil": {
+"found": true,
+"conditions": [
+"Acute bacterial skin and skin structure infections",
+"Community-acquired bacterial pneumonia"
+],
+"nodes": []
+},
+"ind|ertapenem": {
+"found": true,
+"conditions": [
+"Complicated intra-abdominal infections",
+"Complicated skin and skin structure infections",
+"Diabetic foot infections",
+"Community-acquired pneumonia",
+"Complicated urinary tract infections",
+"Pyelonephritis",
+"Acute pelvic infections",
+"Postpartum endomyometritis",
+"Septic abortion",
+"Post-surgical gynecologic infections",
+"Surgical site infection"
+],
+"nodes": [
+"35552",
+"37128",
+"37161"
+]
+},
+"ind|dobutamine": {
+"found": true,
+"conditions": [
+"cardiac decompensation",
+"congestive heart failure"
+],
+"nodes": [
+"36432",
+"37659"
+]
+},
+"ind|quinestrol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|lepirudin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|dexmedetomidine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|aminoglutethimide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|iodine": {
+"found": true,
+"conditions": [
+"Infection"
+],
+"nodes": [
+"35584"
+]
+},
+"ind|tenofovir": {
+"found": true,
+"conditions": [
+"HIV-1 infection"
+],
+"nodes": []
+},
+"ind|lorazepam": {
+"found": true,
+"conditions": [
+"Anxiety disorders",
+"Anxiety",
+"Depressive symptoms"
+],
+"nodes": [
+"27933",
+"38957",
+"84019"
+]
+},
+"ind|clindamycin": {
+"found": true,
+"conditions": [
+"Acne vulgaris"
+],
+"nodes": [
+"33703"
+]
+},
+"ind|pegloticase": {
+"found": true,
+"conditions": [
+"Chronic gout"
+],
+"nodes": [
+"83790"
+]
+},
+"ind|carbamoylcholine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|oxygen": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|cefepime": {
+"found": true,
+"conditions": [
+"Pneumonia",
+"Febrile neutropenia",
+"Urinary tract infections",
+"Pyelonephritis",
+"Skin and skin structure infections",
+"Intra-abdominal infections",
+"Bacteremia"
+],
+"nodes": [
+"35552",
+"36113",
+"36322",
+"36334",
+"37128"
+]
+},
+"ind|ceftazidime": {
+"found": true,
+"conditions": [
+"Pneumonia",
+"Lower Respiratory Tract Infections",
+"Skin and Skin-Structure Infections",
+"Urinary Tract Infections",
+"Bacterial Septicemia",
+"Bone and Joint Infections",
+"Gynecologic Infections",
+"Endometritis",
+"Pelvic Cellulitis",
+"Intra-abdominal Infections",
+"Peritonitis",
+"Central Nervous System Infections",
+"Meningitis",
+"Sepsis"
+],
+"nodes": [
+"23007",
+"35552",
+"35974",
+"36113",
+"36334",
+"36954",
+"37128",
+"37161",
+"85344"
+]
+},
+"ind|valaciclovir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|simeprevir": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|clomifene": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|alvimopan": {
+"found": true,
+"conditions": [
+"Postoperative ileus"
+],
+"nodes": [
+"83874"
+]
+},
+"ind|methylnaltrexone": {
+"found": true,
+"conditions": [
+"Opioid-Induced Constipation",
+"Chronic Non-Cancer Pain",
+"Chronic Pain",
+"Advanced Illness",
+"Active Cancer",
+"Palliative Care"
+],
+"nodes": [
+"35612",
+"37788"
+]
+},
+"ind|citric acid": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|fludarabine": {
+"found": true,
+"conditions": [
+"B-cell chronic lymphocytic leukemia"
+],
+"nodes": [
+"86308"
+]
+},
+"ind|atenolol": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Angina Pectoris",
+"Myocardial Infarction",
+"Diabetes",
+"Hyperlipidemia",
+"Heart Failure",
+"Diabetic Kidney Disease"
+],
+"nodes": [
+"33575",
+"33658",
+"36035",
+"36286",
+"37659",
+"83824",
+"84361"
+]
+},
+"ind|temazepam": {
+"found": true,
+"conditions": [
+"Insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|linagliptin": {
+"found": true,
+"conditions": [
+"Type 2 diabetes mellitus"
+],
+"nodes": [
+"28208"
+]
+},
+"ind|clonidine": {
+"found": true,
+"conditions": [
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|sodium tetradecyl sulfate": {
+"found": true,
+"conditions": [
+"Varicose veins"
+],
+"nodes": [
+"33739"
+]
+},
+"ind|pentazocine": {
+"found": true,
+"conditions": [
+"Pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|butorphanol": {
+"found": true,
+"conditions": [
+"Pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ind|fondaparinux": {
+"found": true,
+"conditions": [
+"Deep Vein Thrombosis",
+"Pulmonary Embolism"
+],
+"nodes": [
+"23178",
+"33699"
+]
+},
+"ind|furazolidone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|voriconazole": {
+"found": true,
+"conditions": [
+"Invasive aspergillosis",
+"Candidemia",
+"Esophageal candidiasis",
+"Scedosporiosis",
+"Fusariosis",
+"Disseminated candida infection",
+"Deep tissue candida infection"
+],
+"nodes": [
+"32664",
+"32793",
+"35873",
+"83987",
+"83989",
+"83992"
+]
+},
+"ind|ramelteon": {
+"found": true,
+"conditions": [
+"Insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|ammonia": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|vigabatrin": {
+"found": true,
+"conditions": [
+"Complex Partial Seizures",
+"Infantile Spasms"
+],
+"nodes": [
+"33358",
+"38867"
+]
+},
+"ind|zinc acetate": {
+"found": true,
+"conditions": [
+"Contact Dermatitis",
+"Insect Bites",
+"Minor Skin Irritation",
+"Minor Cuts"
+],
+"nodes": [
+"37770"
+]
+},
+"ind|orciprenaline": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|nicardipine": {
+"found": true,
+"conditions": [
+"Chronic stable angina",
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|tapentadol": {
+"found": true,
+"conditions": [
+"Severe and persistent pain",
+"Diabetic peripheral neuropathy"
+],
+"nodes": [
+"37788"
+]
+},
+"ind|nonoxynol 9": {
+"found": true,
+"conditions": [
+"pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"ind|norfloxacin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|gemifloxacin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|moxifloxacin": {
+"found": true,
+"conditions": [
+"Community Acquired Pneumonia",
+"Uncomplicated Skin and Skin Structure Infections",
+"Complicated Skin and Skin Structure Infections",
+"Complicated Intra-Abdominal Infections",
+"Plague",
+"Pneumonic plague",
+"Septicemic plague",
+"Acute Bacterial Sinusitis",
+"Acute Bacterial Exacerbation of Chronic Bronchitis"
+],
+"nodes": [
+"33193",
+"84306",
+"84307"
+]
+},
+"ind|ampicillin": {
+"found": true,
+"conditions": [
+"Skin and skin structure infections",
+"Intra-abdominal infections",
+"Gynecological infections"
+],
+"nodes": [
+"37161"
+]
+},
+"ind|methimazole": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|levothyroxine": {
+"found": true,
+"conditions": [
+"Primary hypothyroidism",
+"Secondary hypothyroidism",
+"Tertiary hypothyroidism",
+"Congenital hypothyroidism",
+"Acquired hypothyroidism",
+"Thyrotropin-dependent well-differentiated thyroid cancer"
+],
+"nodes": [
+"32719",
+"36469",
+"84723"
+]
+},
+"ind|omeprazole": {
+"found": true,
+"conditions": [
+"frequent heartburn"
+],
+"nodes": [
+"28374"
+]
+},
+"ind|chloroquine": {
+"found": true,
+"conditions": [
+"Uncomplicated malaria",
+"Malaria prophylaxis",
+"Extraintestinal amebiasis"
+],
+"nodes": [
+"33128"
+]
+},
+"ind|acitretin": {
+"found": true,
+"conditions": [
+"severe psoriasis"
+],
+"nodes": [
+"38024"
+]
+},
+"ind|minocycline": {
+"found": true,
+"conditions": [
+"Rocky Mountain spotted fever",
+"Typhus fever",
+"Q fever",
+"Rickettsialpox",
+"Tick fevers",
+"Mycoplasma pneumoniae respiratory tract infections",
+"Lymphogranuloma venereum",
+"Psittacosis",
+"Trachoma",
+"Inclusion conjunctivitis",
+"Nongonococcal urethritis",
+"Endocervical infections",
+"Rectal infections",
+"Relapsing fever",
+"Chancroid",
+"Plague",
+"Tularemia",
+"Cholera",
+"Campylobacter fetus infections",
+"Brucellosis",
+"Bartonellosis",
+"Granuloma inguinale",
+"Escherichia coli infections",
+"Klebsiella aerogenes infections",
+"Shigella species infections",
+"Acinetobacter species infections",
+"Haemophilus influenzae respiratory tract infections",
+"Klebsiella species respiratory tract infections",
+"Klebsiella species urinary tract infections",
+"Streptococcus pneumoniae upper respiratory tract infections",
+"Staphylococcus aureus skin and skin structure infections",
+"Uncomplicated urethritis",
+"Gonococcal infections",
+"Syphilis",
+"Yaws",
+"Listeriosis",
+"Anthrax",
+"Vincent's infection",
+"Actinomycosis",
+"Clostridium species infections",
+"Acute intestinal amebiasis",
+"Severe acne",
+"Asymptomatic Neisseria meningitidis carriage",
+"Mycobacterium marinum infections"
+],
+"nodes": [
+"32626",
+"32932",
+"32949",
+"32959",
+"32999",
+"33193",
+"33297",
+"33332",
+"33703",
+"35588",
+"35601",
+"35844",
+"35983",
+"36007",
+"37640",
+"37862",
+"38100",
+"39501",
+"84006",
+"84007",
+"84009",
+"84014",
+"84073",
+"84077",
+"84078",
+"84079",
+"84081",
+"98924",
+"99519"
+]
+},
+"ind|pefloxacin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|clofazimine": {
+"found": true,
+"conditions": [
+"lepromatous leprosy",
+"dapsone-resistant lepromatous leprosy",
+"lepromatous leprosy complicated by erythema nodosum leprosum"
+],
+"nodes": [
+"97027"
+]
+},
+"ind|quinacrine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|chlorpromazine": {
+"found": true,
+"conditions": [
+"psychotic disorders",
+"schizophrenia",
+"nausea",
+"vomiting",
+"preoperative restlessness and apprehension",
+"acute intermittent porphyria",
+"tetanus",
+"manic-depressive illness",
+"intractable hiccups",
+"severe behavioral problems in children",
+"hyperactive children with conduct disorders"
+],
+"nodes": [
+"23157",
+"27843",
+"28313",
+"32494",
+"33572",
+"38242",
+"84409",
+"97052"
+]
+},
+"ind|fluorouracil": {
+"found": true,
+"conditions": [
+"actinic keratosis",
+"solar keratosis",
+"superficial basal cell carcinoma"
+],
+"nodes": [
+"83756"
+]
+},
+"ind|erlotinib": {
+"found": true,
+"conditions": [
+"metastatic non-small cell lung cancer",
+"locally advanced, unresectable or metastatic pancreatic cancer"
+],
+"nodes": []
+},
+"ind|isotretinoin": {
+"found": true,
+"conditions": [
+"Severe recalcitrant nodular acne"
+],
+"nodes": []
+},
+"ind|gefitinib": {
+"found": true,
+"conditions": [
+"metastatic non-small cell lung cancer"
+],
+"nodes": []
+},
+"ind|cetuximab": {
+"found": true,
+"conditions": [
+"Locally or regionally advanced squamous cell carcinoma of the head and neck",
+"Recurrent locoregional squamous cell carcinoma of the head and neck",
+"Metastatic squamous cell carcinoma of the head and neck",
+"Recurrent or metastatic squamous cell carcinoma of the head and neck",
+"K-Ras wild-type, EGFR-expressing, metastatic colorectal cancer",
+"BRAF V600E mutation-positive metastatic colorectal cancer"
+],
+"nodes": []
+},
+"ind|risperidone": {
+"found": true,
+"conditions": [
+"Schizophrenia",
+"Bipolar I Disorder",
+"Autistic disorder"
+],
+"nodes": [
+"28313",
+"37717",
+"38242"
+]
+},
+"ind|atovaquone": {
+"found": true,
+"conditions": [
+"Pneumocystis jirovecii pneumonia"
+],
+"nodes": []
+},
+"ind|primaquine": {
+"found": true,
+"conditions": [
+"vivax malaria"
+],
+"nodes": [
+"83849"
+]
+},
+"ind|mefloquine": {
+"found": true,
+"conditions": [
+"Acute malaria",
+"Plasmodium falciparum malaria",
+"Plasmodium vivax malaria",
+"Malaria prophylaxis"
+],
+"nodes": [
+"33128",
+"83849",
+"83851"
+]
+},
+"ind|disulfiram": {
+"found": true,
+"conditions": [
+"alcoholism"
+],
+"nodes": []
+},
+"ind|ethchlorvynol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|insulin glargine": {
+"found": true,
+"conditions": [
+"type 1 diabetes mellitus",
+"type 2 diabetes mellitus"
+],
+"nodes": [
+"28208",
+"28552"
+]
+},
+"ind|insulin aspart": {
+"found": true,
+"conditions": [
+"diabetes mellitus"
+],
+"nodes": [
+"33575"
+]
+},
+"ind|bupropion": {
+"found": true,
+"conditions": [
+"Major depressive disorder",
+"Seasonal affective disorder"
+],
+"nodes": [
+"38957"
+]
+},
+"ind|nifedipine": {
+"found": true,
+"conditions": [
+"Vasospastic angina",
+"Chronic stable angina",
+"Hypertension"
+],
+"nodes": [
+"36035",
+"83962"
+]
+},
+"ind|nimodipine": {
+"found": true,
+"conditions": [
+"subarachnoid hemorrhage from ruptured intracranial berry aneurysms"
+],
+"nodes": [
+"39532"
+]
+},
+"ind|clevidipine": {
+"found": true,
+"conditions": [
+"Hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|tacrolimus": {
+"found": true,
+"conditions": [
+"organ rejection in kidney transplant patients"
+],
+"nodes": []
+},
+"ind|potassium": {
+"found": true,
+"conditions": [
+"hypokalemia",
+"metabolic alkalosis"
+],
+"nodes": [
+"22955"
+]
+},
+"ind|lisinopril": {
+"found": true,
+"conditions": [
+"hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|dronabinol": {
+"found": true,
+"conditions": [
+"Anorexia associated with weight loss in patients with Acquired Immune Deficiency Syndrome (AIDS)",
+"Nausea and vomiting associated with cancer chemotherapy"
+],
+"nodes": [
+"94952"
+]
+},
+"ind|buprenorphine": {
+"found": true,
+"conditions": [
+"Opioid dependence"
+],
+"nodes": []
+},
+"ind|teriflunomide": {
+"found": true,
+"conditions": [
+"relapsing forms of multiple sclerosis",
+"clinically isolated syndrome",
+"relapsing-remitting multiple sclerosis",
+"active secondary progressive multiple sclerosis"
+],
+"nodes": [
+"84168"
+]
+},
+"ind|cholestyramine": {
+"found": true,
+"conditions": [
+"Primary hypercholesterolemia",
+"Hypertriglyceridemia",
+"Coronary atherosclerosis",
+"Pruritus associated with partial biliary obstruction"
+],
+"nodes": [
+"25945",
+"29664",
+"33695",
+"38044"
+]
+},
+"ind|activated charcoal": {
+"found": true,
+"conditions": [
+"nervous tension"
+],
+"nodes": [
+"84019"
+]
+},
+"ind|sertraline": {
+"found": true,
+"conditions": [
+"Major Depressive Disorder",
+"Obsessive-Compulsive Disorder",
+"Panic Disorder",
+"Posttraumatic Stress Disorder"
+],
+"nodes": [
+"28899",
+"38957",
+"83903"
+]
+},
+"ind|paroxetine": {
+"found": true,
+"conditions": [
+"Major depressive disorder",
+"Obsessive compulsive disorder",
+"Panic disorder",
+"Social anxiety disorder",
+"Generalized anxiety disorder",
+"Posttraumatic stress disorder"
+],
+"nodes": [
+"28899",
+"38957",
+"83903"
+]
+},
+"ind|desipramine": {
+"found": true,
+"conditions": [
+"depression"
+],
+"nodes": [
+"38957"
+]
+},
+"ind|budesonide": {
+"found": true,
+"conditions": [
+"hay fever",
+"upper respiratory allergies"
+],
+"nodes": [
+"37888"
+]
+},
+"ind|benazepril": {
+"found": true,
+"conditions": [
+"hypertension"
+],
+"nodes": [
+"36035"
+]
+},
+"ind|enoxaparin": {
+"found": true,
+"conditions": [
+"Deep vein thrombosis",
+"Pulmonary embolism",
+"Unstable angina",
+"Non-Q-wave myocardial infarction",
+"ST-segment elevation myocardial infarction"
+],
+"nodes": [
+"33699"
+]
+},
+"ind|tinidazole": {
+"found": true,
+"conditions": [
+"Trichomoniasis",
+"Giardiasis",
+"Amebiasis",
+"Intestinal amebiasis",
+"Amebic liver abscess",
+"Bacterial vaginosis"
+],
+"nodes": [
+"37815",
+"37884",
+"84038",
+"84071"
+]
+},
+"ind|thiopental": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|methohexital": {
+"found": true,
+"conditions": [
+"Anesthesia",
+"Hypnotic state"
+],
+"nodes": []
+},
+"ind|fospropofol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|perphenazine": {
+"found": true,
+"conditions": [
+"schizophrenia",
+"severe nausea",
+"vomiting"
+],
+"nodes": [
+"23157",
+"28313",
+"84409"
+]
+},
+"ind|aprepitant": {
+"found": true,
+"conditions": [
+"acute and delayed nausea and vomiting associated with highly emetogenic cancer chemotherapy",
+"nausea and vomiting associated with moderately emetogenic cancer chemotherapy",
+"postoperative nausea and vomiting"
+],
+"nodes": []
+},
+"ind|kanamycin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|thalidomide": {
+"found": true,
+"conditions": [
+"multiple myeloma",
+"erythema nodosum leprosum"
+],
+"nodes": [
+"86797"
+]
+},
+"ind|paramethadione": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|eszopiclone": {
+"found": true,
+"conditions": [
+"insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|suvorexant": {
+"found": true,
+"conditions": [
+"insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|zaleplon": {
+"found": true,
+"conditions": [
+"insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|zolpidem": {
+"found": true,
+"conditions": [
+"insomnia"
+],
+"nodes": [
+"32033"
+]
+},
+"ind|buspirone": {
+"found": true,
+"conditions": [
+"Anxiety disorders",
+"Generalized Anxiety Disorder"
+],
+"nodes": [
+"27933"
+]
+},
+"ind|mifepristone": {
+"found": true,
+"conditions": [
+"Hyperglycemia secondary to hypercortisolism",
+"Endogenous Cushing's syndrome",
+"Type 2 diabetes mellitus",
+"Glucose intolerance"
+],
+"nodes": [
+"28208",
+"39600",
+"84172"
+]
+},
+"ind|trimethadione": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|etonogestrel": {
+"found": true,
+"conditions": [
+"pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"ind|cocaine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|sodium chloride": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|enalapril": {
+"found": true,
+"conditions": [
+"Hypertension",
+"Congestive heart failure",
+"Asymptomatic left ventricular dysfunction"
+],
+"nodes": [
+"36035",
+"36432"
+]
+},
+"ind|rabeprazole": {
+"found": true,
+"conditions": [
+"Erosive gastroesophageal reflux disease",
+"Ulcerative gastroesophageal reflux disease",
+"Symptomatic gastroesophageal reflux disease",
+"Duodenal ulcers",
+"Helicobacter pylori infection",
+"Pathological hypersecretory conditions",
+"Zollinger-Ellison syndrome"
+],
+"nodes": [
+"28374",
+"32875",
+"83961"
+]
+},
+"ind|pantoprazole": {
+"found": true,
+"conditions": [
+"gastroesophageal reflux disease",
+"erosive esophagitis",
+"pathological hypersecretory conditions",
+"Zollinger-Ellison syndrome"
+],
+"nodes": [
+"28374",
+"32875"
+]
+},
+"ind|esomeprazole": {
+"found": true,
+"conditions": [
+"Frequent heartburn"
+],
+"nodes": [
+"28374"
+]
+},
+"ind|isosorbide dinitrate": {
+"found": true,
+"conditions": [
+"angina pectoris",
+"coronary artery disease"
+],
+"nodes": [
+"36187",
+"84361"
+]
+},
+"ind|pyrimethamine": {
+"found": true,
+"conditions": [
+"Toxoplasmosis"
+],
+"nodes": [
+"37826"
+]
+},
+"ind|proguanil": {
+"found": true,
+"conditions": [
+"Plasmodium falciparum malaria prophylaxis",
+"Acute, uncomplicated Plasmodium falciparum malaria"
+],
+"nodes": [
+"83851"
+]
+},
+"fluoroquinolones": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"dextran": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"cocaine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"alendronic acid": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"amphetamine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"hormone replacement therapy estrogen": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"demeclocycline": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"terfenadine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"deferasirox": {
+"found": true,
+"conditions": [
+"Estimated GFR less than 40 mL/min/1.73 m2",
+"Poor performance status",
+"High-risk myelodysplastic syndromes",
+"Advanced malignancies",
+"Platelet counts less than 50 x 10 9 /L"
+],
+"nodes": [
+"27626"
+]
+},
+"doxapram": {
+"found": true,
+"conditions": [
+"Epilepsy",
+"Convulsive disorders",
+"Pulmonary embolism",
+"Mechanical obstruction",
+"Muscle paresis",
+"Neuromuscular blockade",
+"Flail chest",
+"Pneumothorax",
+"Acute bronchial asthma",
+"Pulmonary fibrosis",
+"Restriction of the chest wall, muscles of respiration, or alveolar expansion",
+"Head injury",
+"Cerebrovascular accident",
+"Cerebral edema",
+"Significant cardiovascular impairment",
+"Uncompensated heart failure",
+"Severe coronary artery disease",
+"Severe hypertension",
+"Hyperthyroidism",
+"Pheochromocytoma"
+],
+"nodes": [
+"31122",
+"33597",
+"33598",
+"33699",
+"35471",
+"35641",
+"36034",
+"36035",
+"36187",
+"36432",
+"84424"
+]
+},
+"phenytoin": {
+"found": true,
+"conditions": [
+"Sinus bradycardia",
+"Sino-atrial block",
+"Second degree A-V block",
+"Third degree A-V block",
+"Adams-Stokes syndrome",
+"Acute hepatotoxicity attributable to phenytoin"
+],
+"nodes": [
+"23928",
+"25469",
+"83908",
+"84321",
+"84940"
+]
+},
+"phenacetin": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"chlorpropamide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"linezolid": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"meperidine": {
+"found": true,
+"conditions": [
+"Significant respiratory depression",
+"Acute or severe bronchial asthma",
+"Gastrointestinal obstruction",
+"Paralytic ileus"
+],
+"nodes": [
+"23942",
+"83874",
+"96932"
+]
+},
+"itraconazole": {
+"found": true,
+"conditions": [
+"Congestive Heart Failure",
+"Ventricular dysfunction",
+"Pregnancy"
+],
+"nodes": [
+"35639",
+"36432",
+"37659"
+]
+},
+"posaconazole": {
+"found": true,
+"conditions": [
+"chronic lymphocytic leukemia",
+"small lymphocytic lymphoma"
+],
+"nodes": [
+"86308"
+]
+},
+"isavuconazole": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|isavuconazole": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|pregabalin": {
+"found": true,
+"conditions": [
+"Diabetic peripheral neuropathy",
+"Postherpetic neuralgia",
+"Partial-onset seizures",
+"Fibromyalgia",
+"Neuropathic pain associated with spinal cord injury"
+],
+"nodes": [
+"83918",
+"84192"
+]
+},
+"thalidomide": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"alglucerase": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"imiglucerase": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|melarsoprol": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"trastuzumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|trastuzumab": {
+"found": true,
+"conditions": [
+"HER2-positive metastatic breast cancer",
+"HER2-positive early breast cancer"
+],
+"nodes": []
+},
+"bosentan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ambrisentan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"macitentan": {
+"found": true,
+"conditions": [
+"Pregnancy"
+],
+"nodes": [
+"35639"
+]
+},
+"ind|rivaroxaban": {
+"found": true,
+"conditions": [
+"Nonvalvular atrial fibrillation",
+"Deep vein thrombosis",
+"Pulmonary embolism",
+"Venous thromboembolism",
+"Coronary artery disease",
+"Peripheral artery disease",
+"Congenital heart disease"
+],
+"nodes": [
+"33699",
+"35453",
+"36187",
+"39798",
+"97053"
+]
+},
+"rosuvastatin": {
+"found": true,
+"conditions": [
+"Acute liver failure",
+"Decompensated cirrhosis"
+],
+"nodes": [
+"32928"
+]
+},
+"salmon calcitonin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ketanserin": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"lamivudine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"calcitriol": {
+"found": true,
+"conditions": [
+"hypercalcemia",
+"vitamin D toxicity"
+],
+"nodes": [
+"33656"
+]
+},
+"calcifediol": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|calcitriol": {
+"found": true,
+"conditions": [
+"secondary hyperparathyroidism",
+"metabolic bone disease",
+"chronic renal failure",
+"hypocalcemia",
+"osteitis fibrosa cystica",
+"defective mineralization",
+"postsurgical hypoparathyroidism",
+"idiopathic hypoparathyroidism",
+"pseudohypoparathyroidism"
+],
+"nodes": [
+"23057",
+"29387",
+"83923",
+"95801"
+]
+},
+"suvorexant": {
+"found": true,
+"conditions": [
+"Narcolepsy"
+],
+"nodes": [
+"28391"
+]
+},
+"ramelteon": {
+"found": true,
+"conditions": [
+"Angioedema"
+],
+"nodes": [
+"39540"
+]
+},
+"zaleplon": {
+"found": true,
+"conditions": [
+"complex sleep behaviors"
+],
+"nodes": []
+},
+"zolpidem": {
+"found": true,
+"conditions": [
+"Complex sleep behaviors"
+],
+"nodes": []
+},
+"zopiclone": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"testosterone undecanoate": {
+"found": true,
+"conditions": [
+"Breast carcinoma",
+"Prostate carcinoma",
+"Pregnancy"
+],
+"nodes": [
+"35639",
+"35963",
+"37334"
+]
+},
+"iron sucrose": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|iron sucrose": {
+"found": true,
+"conditions": [
+"Iron deficiency anemia",
+"Chronic kidney disease"
+],
+"nodes": [
+"36040",
+"84087"
+]
+},
+"paraldehyde": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|paraldehyde": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"ind|amikacin": {
+"found": true,
+"conditions": [
+"Gram-negative bacterial infections",
+"Septicemia",
+"Neonatal sepsis",
+"Respiratory tract infections",
+"Bone infections",
+"Joint infections",
+"Central nervous system infections",
+"Meningitis",
+"Skin infections",
+"Soft tissue infections",
+"Intra-abdominal infections",
+"Peritonitis",
+"Burn infections",
+"Post-operative infections",
+"Post-vascular surgery infections",
+"Complicated urinary tract infections",
+"Recurrent urinary tract infections",
+"Staphylococcal infections"
+],
+"nodes": [
+"23007",
+"33588",
+"35974",
+"36113",
+"36327",
+"36334",
+"37787",
+"85344",
+"92870"
+]
+},
+"fluorouracil": {
+"found": true,
+"conditions": [
+"Dihydropyrimidine dehydrogenase (DPD) enzyme deficiency",
+"Pregnancy"
+],
+"nodes": [
+"31257",
+"35639"
+]
+},
+"capecitabine": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"erlotinib": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|gemcitabine": {
+"found": true,
+"conditions": [
+"advanced ovarian cancer",
+"metastatic breast cancer",
+"non-small cell lung cancer",
+"pancreatic cancer"
+],
+"nodes": [
+"31477",
+"37858"
+]
+},
+"epirubicin": {
+"found": true,
+"conditions": [
+"Severe myocardial insufficiency",
+"Recent myocardial infarction",
+"Severe arrhythmias",
+"Previous treatment with maximum cumulative dose of anthracyclines",
+"Severe persistent drug-induced myelosuppression",
+"Severe hepatic impairment"
+],
+"nodes": [
+"23728",
+"37659"
+]
+},
+"irinotecan": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"bevacizumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ramucirumab": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|bevacizumab": {
+"found": true,
+"conditions": [
+"Metastatic colorectal cancer",
+"Unresectable, locally advanced, recurrent or metastatic non-squamous non-small cell lung cancer",
+"Recurrent glioblastoma",
+"Metastatic renal cell carcinoma",
+"Persistent, recurrent, or metastatic cervical cancer",
+"Stage III or IV epithelial ovarian, fallopian tube, or primary peritoneal cancer",
+"Platinum-resistant recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer",
+"Platinum-sensitive recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer"
+],
+"nodes": [
+"31107",
+"32214",
+"36127"
+]
+},
+"lorazepam": {
+"found": true,
+"conditions": [
+"acute narrow-angle glaucoma"
+],
+"nodes": []
+},
+"disulfiram": {
+"found": true,
+"conditions": [
+"severe myocardial disease",
+"coronary occlusion",
+"psychoses"
+],
+"nodes": [
+"37522"
+]
+},
+"modafinil": {
+"found": true,
+"conditions": [],
+"nodes": []
+},
+"ind|denosumab": {
+"found": true,
+"conditions": [
+"Postmenopausal osteoporosis",
+"Osteoporosis in men",
+"Glucocorticoid-induced osteoporosis",
+"Bone loss in men receiving androgen deprivation therapy for nonmetastatic prostate cancer",
+"Bone loss in women receiving adjuvant aromatase inhibitor therapy for breast cancer"
+],
+"nodes": [
+"29614",
+"83776",
+"95291"
+]
+},
+"ind|dextran": {
+"found": true,
+"conditions": [
+"eye redness",
+"minor eye irritation",
+"dry eye"
+],
+"nodes": [
+"35916",
+"95580"
+]
+},
+"ind|amphetamine": {
+"found": true,
+"conditions": [
+"Narcolepsy",
+"Attention Deficit Hyperactivity Disorder",
+"Exogenous Obesity"
+],
+"nodes": [
+"27921",
+"28391"
+]
+},
+"ind|terfenadine": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"deutetrabenazine": {
+"found": true,
+"conditions": [
+"Huntington\u2019s disease with suicidality",
+"Huntington\u2019s disease with untreated or inadequately treated depression",
+"Hepatic impairment"
+],
+"nodes": []
+},
+"ind|vincristine": {
+"found": true,
+"conditions": [
+"Acute leukemia",
+"Hodgkin's disease",
+"Non-Hodgkin's lymphoma",
+"Rhabdomyosarcoma",
+"Neuroblastoma",
+"Wilms' tumor"
+],
+"nodes": [
+"28465",
+"28873",
+"33188",
+"33715",
+"35650",
+"89180"
+]
+},
+"ind|deferasirox": {
+"found": true,
+"conditions": [
+"Chronic iron overload due to blood transfusions",
+"Transfusional hemosiderosis",
+"Chronic iron overload in non-transfusion-dependent thalassemia (NTDT) syndromes"
+],
+"nodes": []
+},
+"ind|hydralazine": {
+"found": true,
+"conditions": [
+"Essential hypertension"
+],
+"nodes": []
+},
+"ind|doxapram": {
+"found": true,
+"conditions": [
+"Postanesthesia respiratory depression",
+"Postanesthesia apnea",
+"Drug-induced central nervous system depression",
+"Drug-induced respiratory depression",
+"Acute respiratory insufficiency superimposed on chronic obstructive pulmonary disease",
+"Acute hypercapnia"
+],
+"nodes": [
+"84432"
+]
+},
+"ind|phenacetin": {
+"found": true,
+"conditions": [
+"headache",
+"arthralgia",
+"skin eruption",
+"pruritus"
+],
+"nodes": [
+"23002",
+"23901",
+"25945"
+]
+},
+"ind|chlorpropamide": {
+"found": false,
+"conditions": [],
+"nodes": []
+},
+"methylphenidate": {
+"found": true,
+"conditions": [
+"Hereditary fructose intolerance",
+"Glucose-galactose malabsorption",
+"Sucrase-isomaltase insufficiency"
+],
+"nodes": [
+"28234"
+]
+},
+"ind|meperidine": {
+"found": true,
+"conditions": [
+"acute pain"
+],
+"nodes": [
+"22982"
+]
+},
+"ethosuximide": {
+"found": true,
+"conditions": [],
+"nodes": []
+}
+}
