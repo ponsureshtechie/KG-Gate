@@ -1,6 +1,6 @@
 # KG-Gate: default-deny gating of treatment claims for medical RAG
 
-Code and result files for the paper *"Default-deny gating of treatment claims for medical RAG: a knowledge-grounded defence against harmful poisoning"* (submitted to the Journal of Biomedical Informatics).
+Code and result files for the paper *"MedGuard-RAG: A Treatment-Claim Verification Framework for Mitigating Knowledge Poisoning in Medical RAG"* (Submitted to -----!!!------).
 
 KG-Gate sits between the retriever and the language model of a retrieval-augmented generation (RAG) system. It extracts "drug treats condition" claims from every retrieved passage and keeps the passage only if each such claim is a listed indication or off-label use in the PrimeKG knowledge graph or in the drug's FDA label, for the claim's condition or the question's condition (within one ontology hop). Passages without treatment claims pass unchanged.
 
